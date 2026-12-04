@@ -57,12 +57,7 @@ function initHamburgerMenu() {
 
     // Close sidebar when a link is clicked
     sidebarLinks.forEach(link => {
-        link.addEventListener('click', (e) => {
-            // Allow donation modal link to work
-            if (link.classList.contains('btn-donate')) {
-                e.preventDefault();
-            }
-            
+        link.addEventListener('click', () => {
             mobileSidebar.classList.remove('active');
             sidebarOverlay.classList.remove('active');
             
@@ -107,8 +102,10 @@ if (contactForm) {
     contactForm.addEventListener('submit', function(e) {
         e.preventDefault();
         
-        // In a real scenario, you would send this data to a server
-        alert('Thank you for your message! Al-Noor Charity Organization will contact you soon.');
+        // Opens the visitor's email app with the message addressed to Al-Noor
+        const f = this.querySelectorAll('input, textarea');
+        const body = `Name: ${f[0].value}\nEmail: ${f[1].value}\n\n${f[2].value}`;
+        window.location.href = 'mailto:info@alnoorceylon.org?subject=' + encodeURIComponent('Website enquiry from ' + f[0].value) + '&body=' + encodeURIComponent(body);
         
         // Clear the form after submission
         this.reset();
@@ -207,7 +204,8 @@ function initDonationModal() {
                 currency: document.getElementById('donationCurrency').value
             };
             
-            // In a real scenario, you would send this data to a server
+            const body = `Project: ${formData.category}\nAmount: ${formData.currency} ${formData.amount}\nEmail: ${formData.email}\n\nI would like to make this donation. Please contact me with payment details.`;
+            window.location.href = 'mailto:info@alnoorceylon.org?subject=' + encodeURIComponent('Donation pledge - ' + formData.category) + '&body=' + encodeURIComponent(body);
             alert(`Thank you for your donation!\n\nProject: ${formData.category}\nAmount: ${formData.currency} ${formData.amount}\nEmail: ${formData.email}\n\nWe will contact you shortly to complete the donation process.`);
             
             // Reset form and close modal
