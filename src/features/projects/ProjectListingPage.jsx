@@ -1,6 +1,7 @@
 import { categories, listingContent } from "./projectData.js";
 import useAutoScroll from "../../shared/hooks/useAutoScroll.js";
 import { impactReport } from "../impact/impactReport.js";
+import CountUp from "../impact/CountUp.jsx";
 
 function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
@@ -27,6 +28,7 @@ function ProjectItem({ project }) {
 }
 
 function CategoryImpact({ categoryKey, categoryTitle }) {
+  const listRef = useAutoScroll();
   const metrics = impactReport.groups
     .flatMap((group) => group.items)
     .filter((item) => item.projectKey === categoryKey);
@@ -41,10 +43,12 @@ function CategoryImpact({ categoryKey, categoryTitle }) {
       aria-label={`Reported results for ${categoryTitle}`}
     >
       <h3>Reported Results</h3>
-      <ul className="category-impact-list">
+      <ul className="category-impact-list" ref={listRef}>
         {metrics.map((item) => (
           <li key={item.label}>
-            <strong>{item.count}</strong>
+            <strong>
+              <CountUp value={item.count} />
+            </strong>
             <span>{item.label}</span>
           </li>
         ))}

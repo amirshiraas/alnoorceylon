@@ -3,6 +3,7 @@ export const impactReport = {
   groups: [
     {
       title: "Water",
+      icon: "fa-droplet",
       items: [
         { count: "2,000+", label: "Tube wells", projectKey: "water" },
         { count: "700+", label: "1,000 L water tanks", projectKey: "water" },
@@ -12,14 +13,17 @@ export const impactReport = {
       ],
     },
     {
-      title: "Health",
+      title: "Food & Ramadan",
+      icon: "fa-utensils",
       items: [
-        { count: "2,000+", label: "Eye surgeries", projectKey: "medical" },
-        { count: "4", label: "Dialysis machines", projectKey: "medical" },
+        { count: "10,000+", label: "Iftars", projectKey: "social" },
+        { count: "5,000+", label: "Zakat al-Fitr", projectKey: "social" },
+        { count: "8,000+", label: "Ramadan food packs", projectKey: "social" },
       ],
     },
     {
       title: "Livestock & Livelihoods",
+      icon: "fa-seedling",
       items: [
         { count: "200+", label: "Milk cows", projectKey: "cows" },
         { count: "500+", label: "Goat farms", projectKey: "cows" },
@@ -28,15 +32,8 @@ export const impactReport = {
       ],
     },
     {
-      title: "Qurban & Aqeeqah",
-      items: [
-        { count: "100+", label: "Udhiyah bulls", projectKey: "cows" },
-        { count: "750+", label: "Udhiyah goats", projectKey: "cows" },
-        { count: "200+", label: "Aqeeqah", projectKey: "cows" },
-      ],
-    },
-    {
       title: "Education & Religion",
+      icon: "fa-graduation-cap",
       items: [
         {
           count: "50+",
@@ -57,15 +54,25 @@ export const impactReport = {
       ],
     },
     {
-      title: "Food & Ramadan",
+      title: "Qurban & Aqeeqah",
+      icon: "fa-hand-holding-heart",
       items: [
-        { count: "10,000+", label: "Iftars", projectKey: "social" },
-        { count: "5,000+", label: "Zakat al-Fitr", projectKey: "social" },
-        { count: "8000+", label: "Ramadan food packs", projectKey: "social" },
+        { count: "100+", label: "Udhiyah bulls", projectKey: "cows" },
+        { count: "750+", label: "Udhiyah goats", projectKey: "cows" },
+        { count: "200+", label: "Aqeeqah", projectKey: "cows" },
+      ],
+    },
+    {
+      title: "Health",
+      icon: "fa-heart-pulse",
+      items: [
+        { count: "2,000+", label: "Eye surgeries", projectKey: "medical" },
+        { count: "4", label: "Dialysis machines", projectKey: "medical" },
       ],
     },
     {
       title: "Orphans & Families",
+      icon: "fa-child",
       items: [
         {
           count: "50+",
@@ -77,6 +84,7 @@ export const impactReport = {
     },
     {
       title: "Housing",
+      icon: "fa-house",
       items: [{ count: "50+", label: "Houses built", projectKey: "housing" }],
     },
   ],
