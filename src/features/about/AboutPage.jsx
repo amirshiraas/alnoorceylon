@@ -38,19 +38,42 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="founder-section">
-        <div className="container founder-card">
-          <img
-            src={assetPath(founder.image.src)}
-            alt={founder.image.alt}
-            className="founder-image"
-            loading="lazy"
-            decoding="async"
-          />
-          <div className="founder-content">
-            <p className="founder-eyebrow">{founder.eyebrow}</p>
-            <h2>{founder.name}</h2>
-            <p>{founder.description}</p>
+      <section className="team-section">
+        <div className="container">
+          <div className="section-title">
+            <h2>Our Team</h2>
+            <p>Meet the people helping Al-Noor serve communities across Sri Lanka.</p>
+          </div>
+          <div className="team-grid">
+            <article className="team-card">
+              <img
+                src={assetPath(founder.image.src)}
+                alt={founder.image.alt}
+                className="founder-team-image"
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="card-text">
+                <h3>{founder.name}</h3>
+                <p>
+                  <strong>Founder</strong>
+                </p>
+              </div>
+            </article>
+            <article className="team-card">
+              <img
+                src="/pics/feeros.png"
+                alt="Mr. Feeros Farook, Secretary of Al-Noor Charity Organization"
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="card-text">
+                <h3>Mr. Feeros Farook</h3>
+                <p>
+                  <strong>Secretary</strong>
+                </p>
+              </div>
+            </article>
           </div>
         </div>
       </section>

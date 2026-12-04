@@ -1,4 +1,5 @@
 import { homeContent } from "../projects/projectData.js";
+import ImpactReport from "../impact/ImpactReport.jsx";
 
 function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
@@ -16,6 +17,8 @@ export default function HomePage() {
           </a>
         </div>
       </header>
+
+      <ImpactReport />
 
       <section id="projects" className="projects">
         <div className="section-title">

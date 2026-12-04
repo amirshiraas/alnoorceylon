@@ -1,5 +1,6 @@
 import { categories, listingContent } from "./projectData.js";
 import useAutoScroll from "../../shared/hooks/useAutoScroll.js";
+import ImpactReport from "../impact/ImpactReport.jsx";
 
 function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
@@ -71,6 +72,8 @@ export default function ProjectListingPage() {
           ))}
         </div>
       </div>
+
+      <ImpactReport />
 
       <main className="projects-main-container" id="projects-container">
         {categories.map((category) => (
