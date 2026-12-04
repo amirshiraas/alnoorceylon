@@ -1,70 +1,83 @@
 export const impactReport = {
-  period: "2016–September 2022",
-  source:
-    "Source: Al Najat report, 2016–2022 (2022 figures cover January–September). The report lists 8,000+ projects; 35,000+ is an estimate combining different output types, not a count of unique projects.",
   combinedOutputEstimate: "35,000+",
   groups: [
     {
       title: "Water",
       items: [
-        { count: "2,000+", label: "Tube wells" },
-        { count: "700+", label: "1,000 L water tanks" },
-        { count: "300+", label: "1,500 L water tanks" },
-        { count: "20+", label: "50,000 L community tanks" },
-        { count: "100+", label: "Water meters" },
+        { count: "2,000+", label: "Tube wells", projectKey: "water" },
+        { count: "700+", label: "1,000 L water tanks", projectKey: "water" },
+        { count: "300+", label: "1,500 L water tanks", projectKey: "water" },
+        { count: "20+", label: "50,000 L community tanks", projectKey: "water" },
+        { count: "100+", label: "Water meters", projectKey: "water" },
       ],
     },
     {
       title: "Health",
       items: [
-        { count: "2,000+", label: "Eye surgeries" },
-        { count: "4", label: "Dialysis machines" },
+        { count: "2,000+", label: "Eye surgeries", projectKey: "medical" },
+        { count: "4", label: "Dialysis machines", projectKey: "medical" },
       ],
     },
     {
       title: "Livestock & Livelihoods",
       items: [
-        { count: "200+", label: "Milk cows" },
-        { count: "500+", label: "Goat farms" },
-        { count: "100+", label: "Poultry units" },
-        { count: "100+", label: "Shops (baqala)" },
+        { count: "200+", label: "Milk cows", projectKey: "cows" },
+        { count: "500+", label: "Goat farms", projectKey: "cows" },
+        { count: "100+", label: "Poultry units", projectKey: "cows" },
+        { count: "100+", label: "Shops (baqala)", projectKey: "cows" },
       ],
     },
     {
       title: "Qurban & Aqeeqah",
       items: [
-        { count: "100+", label: "Udhiyah bulls" },
-        { count: "750+", label: "Udhiyah goats" },
-        { count: "200+", label: "Aqeeqah" },
+        { count: "100+", label: "Udhiyah bulls", projectKey: "cows" },
+        { count: "750+", label: "Udhiyah goats", projectKey: "cows" },
+        { count: "200+", label: "Aqeeqah", projectKey: "cows" },
       ],
     },
     {
       title: "Education & Religion",
       items: [
-        { count: "50+", label: "Quran circles (Halaqat)" },
-        { count: "1,000+", label: "School equipment" },
-        { count: "30+", label: "Masjids" },
-        { count: "10+", label: "School buildings" },
+        {
+          count: "50+",
+          label: "Quran circles (Halaqat)",
+          projectKey: "education",
+        },
+        {
+          count: "1,000+",
+          label: "School equipment",
+          projectKey: "education",
+        },
+        { count: "30+", label: "Masjids", projectKey: "mosques" },
+        {
+          count: "10+",
+          label: "School buildings",
+          projectKey: "education",
+        },
       ],
     },
     {
       title: "Food & Ramadan",
       items: [
-        { count: "10,000+", label: "Iftars" },
-        { count: "5,000+", label: "Zakat al-Fitr" },
-        { count: "8,000+", label: "Ramadan food packs" },
+        { count: "10,000+", label: "Iftars", projectKey: "social" },
+        { count: "5,000+", label: "Zakat al-Fitr", projectKey: "social" },
+        { count: "8,000+", label: "Ramadan food packs", projectKey: "social" },
       ],
     },
     {
       title: "Orphans & Families",
       items: [
-        { count: "50+", label: "Children in the orphanage" },
-        { count: "500+", label: "Poor families helped" },
+        {
+          count: "50+",
+          label: "Children in the orphanage",
+          projectKey: "orphanage",
+        },
+        { count: "500+", label: "Poor families helped", projectKey: "social" },
       ],
     },
     {
       title: "Housing",
-      items: [{ count: "50+", label: "Houses built" }],
+      items: [{ count: "50+", label: "Houses built", projectKey: "housing" }],
     },
   ],
 };

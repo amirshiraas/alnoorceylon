@@ -1,6 +1,6 @@
 import { categories, listingContent } from "./projectData.js";
 import useAutoScroll from "../../shared/hooks/useAutoScroll.js";
-import ImpactReport from "../impact/ImpactReport.jsx";
+import { impactReport } from "../impact/impactReport.js";
 
 function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
@@ -26,6 +26,33 @@ function ProjectItem({ project }) {
   );
 }
 
+function CategoryImpact({ categoryKey, categoryTitle }) {
+  const metrics = impactReport.groups
+    .flatMap((group) => group.items)
+    .filter((item) => item.projectKey === categoryKey);
+
+  if (metrics.length === 0) {
+    return null;
+  }
+
+  return (
+    <aside
+      className="category-impact"
+      aria-label={`Reported results for ${categoryTitle}`}
+    >
+      <h3>Reported Results</h3>
+      <ul className="category-impact-list">
+        {metrics.map((item) => (
+          <li key={item.label}>
+            <strong>{item.count}</strong>
+            <span>{item.label}</span>
+          </li>
+        ))}
+      </ul>
+    </aside>
+  );
+}
+
 function CategoryRow({ category }) {
   const sliderRef = useAutoScroll();
 
@@ -45,6 +72,10 @@ function CategoryRow({ category }) {
           />
         ))}
       </div>
+      <CategoryImpact
+        categoryKey={category.key}
+        categoryTitle={category.title}
+      />
     </section>
   );
 }
@@ -72,8 +103,6 @@ export default function ProjectListingPage() {
           ))}
         </div>
       </div>
-
-      <ImpactReport />
 
       <main className="projects-main-container" id="projects-container">
         {categories.map((category) => (

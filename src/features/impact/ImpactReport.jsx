@@ -5,7 +5,6 @@ export default function ImpactReport() {
     <section className="impact-report" aria-labelledby="impact-report-title">
       <div className="section-title">
         <h2 id="impact-report-title">Our Impact in Numbers</h2>
-        <p>Selected achievements reported for {impactReport.period}.</p>
       </div>
 
       <div className="impact-report-totals">
@@ -30,8 +29,6 @@ export default function ImpactReport() {
           </article>
         ))}
       </div>
-
-      <p className="impact-report-source">{impactReport.source}</p>
     </section>
   );
 }
