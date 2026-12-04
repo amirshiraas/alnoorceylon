@@ -1,0 +1,1575 @@
+{
+  "home": {
+    "title": "Bringing Hope to Sri Lanka",
+    "subtitle": "Empowering the needy through sustainable projects and compassionate giving.",
+    "projects": [
+      {
+        "image": {
+          "src": "pics/projects/water-card.jpg",
+          "alt": "Water Wells & Filters"
+        },
+        "title": "Water Wells & Filters",
+        "description": "Community water tanks, tube wells and purification units that bring safe drinking water to villages, schools and hospitals.",
+        "href": "water-well.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/housing-card.jpg",
+          "alt": "Housing & Reconditioning"
+        },
+        "title": "Housing & Reconditioning",
+        "description": "Building new homes and repairing damaged houses so families can live safely and with dignity.",
+        "href": "housing.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/orphanage-card.jpg",
+          "alt": "Orphanage Sponsoring"
+        },
+        "title": "Orphanage Sponsoring",
+        "description": "Supporting orphaned children with a safe home, clothing, food, education and moments of joy.",
+        "href": "orphanage.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/cows-card.jpg",
+          "alt": "Cow Donations & Sacrifices"
+        },
+        "title": "Cow Donations & Sacrifices",
+        "description": "Milk cows and goats that give poor families an income, plus Qurban and Aqeeqah meat distribution.",
+        "href": "cows.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/medical-card.jpg",
+          "alt": "Health & Medical Aid"
+        },
+        "title": "Health & Medical Aid",
+        "description": "Eye surgeries, dialysis machines, hospital equipment and treatment costs for patients in need.",
+        "href": "medical.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/education-card.jpg",
+          "alt": "Educational Projects"
+        },
+        "title": "Educational Projects",
+        "description": "Student sponsorships, Quran classes (Halaqat) and school buildings for children in poor communities.",
+        "href": "education.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/mosques-card.jpg",
+          "alt": "Building Mosques"
+        },
+        "title": "Building Mosques",
+        "description": "Building and repairing mosques that serve as centres for prayer, learning and community life.",
+        "href": "mosques.html"
+      },
+      {
+        "image": {
+          "src": "pics/projects/social-card.jpg",
+          "alt": "Social Projects"
+        },
+        "title": "Social Projects",
+        "description": "Food packs, family support and community projects that strengthen everyday life across Sri Lanka.",
+        "href": "social.html"
+      }
+    ]
+  },
+  "listing": {
+    "title": "Our Impact",
+    "subtitle": "Every project below is a real project from our field archive, with photos from the day."
+  },
+  "categories": [
+    {
+      "key": "water",
+      "page": "water-well",
+      "title": "Water Wells & Filters",
+      "href": "water-well.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/water-01.jpg",
+            "alt": "1,500 L Water Project, Ninthavur"
+          },
+          "meta": "11 July 2021 · Ninthavur, Ampara",
+          "title": "1,500 L Water Project, Ninthavur",
+          "description": "A 1,500-litre tank with a row of public taps, opened for the community in Ninthavur. Residents can now drink and collect clean water right on their doorstep."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-02.jpg",
+            "alt": "Water Project at an Army Camp"
+          },
+          "meta": "11 July 2021 · Eastern Province",
+          "title": "Water Project at an Army Camp",
+          "description": "Foundation work for a 1,500-litre water supply, carried out together with camp officers and local volunteers."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-03.jpg",
+            "alt": "Siddha Ayurveda Base Hospital Tank"
+          },
+          "meta": "2020 · Base Hospital of Siddha Ayurveda",
+          "title": "Siddha Ayurveda Base Hospital Tank",
+          "description": "A 1,500-litre water point at the hospital so patients, visitors and staff always have safe drinking water."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-04.jpg",
+            "alt": "50,000 L Water Project, Huruwela"
+          },
+          "meta": "17 October 2021 · Huruwela",
+          "title": "50,000 L Water Project, Huruwela",
+          "description": "A 50,000-litre community water tank opened with the villagers. Children can now fill their buckets at the village tap."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-05.jpg",
+            "alt": "50,000 L Water Project, Rithithenna"
+          },
+          "meta": "16 October 2021 · Rithithenna",
+          "title": "50,000 L Water Project, Rithithenna",
+          "description": "A large community water tower with a public filling station. Families can now fill their containers close to home."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-06.jpg",
+            "alt": "5,000 L Water Tank, Sungavil"
+          },
+          "meta": "21 January 2022 · Sungavil",
+          "title": "5,000 L Water Tank, Sungavil",
+          "description": "A 5,000-litre tank opened for the people of Sungavil, giving a reliable supply through the dry months."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-07.jpg",
+            "alt": "50,000 L Water Project, Imbulpitiya"
+          },
+          "meta": "14 June 2022 · Imbulpitiya",
+          "title": "50,000 L Water Project, Imbulpitiya",
+          "description": "A 50,000-litre village water system handed over to the community at a public opening ceremony."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-08.jpg",
+            "alt": "50,000 L Water Project, Anuradhapura"
+          },
+          "meta": "August 2023 · Anuradhapura",
+          "title": "50,000 L Water Project, Anuradhapura",
+          "description": "Construction progress on a 50,000-litre water project. Donors received a first progress report with photos from the site."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-09.jpg",
+            "alt": "Water Filter for an Orphanage"
+          },
+          "meta": "8 December 2023 · Orphanage",
+          "title": "Water Filter for an Orphanage",
+          "description": "A purification unit installed so that the children at the orphanage drink clean, filtered water every day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-10.jpg",
+            "alt": "50,000 L Water Tank, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "50,000 L Water Tank, Deltota",
+          "description": "A 50,000-litre water tank opened in Deltota after more than a year of work, serving families across the village."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-11.jpg",
+            "alt": "2,000 L Water Tank, Aariyamam"
+          },
+          "meta": "2 October 2024 · Aariyamam",
+          "title": "2,000 L Water Tank, Aariyamam",
+          "description": "A 2,000-litre water tower opened with the local community and children, bringing clean water to a neighbourhood in need."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/water.jpg",
+        "subtitle": "Delivering clean, reliable drinking water to rural families."
+      },
+      "about": {
+        "paragraphs": [
+          "In many rural villages, families still depend on shallow wells, canals or long walks to fetch water. Al-Noor builds community water systems that put safe drinking water within reach of every household.",
+          "Our projects range from 1,500 L and 5,000 L tanks for schools and hospitals to 50,000 L community towers that serve entire villages, plus purification units where the groundwater is unsafe. Larger projects begin with a foundation-stone ceremony and end with a public opening, and donors receive photo reports along the way."
+        ],
+        "highlights": [
+          {
+            "title": "Community water towers",
+            "description": "50,000 L tanks with public taps that serve a whole village."
+          },
+          {
+            "title": "School & hospital tanks",
+            "description": "1,500 L to 5,000 L tanks for institutions that need a steady supply."
+          },
+          {
+            "title": "Purification units",
+            "description": "Filter and RO systems where well water is not safe to drink."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "50,000 L",
+            "label": "Capacity of our largest community tanks"
+          },
+          {
+            "value": "2018",
+            "label": "Building water projects since"
+          },
+          {
+            "value": "11",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/water-01.jpg",
+            "alt": "1,500 L Water Project, Ninthavur"
+          },
+          "meta": "11 July 2021 · Ninthavur, Ampara",
+          "title": "1,500 L Water Project, Ninthavur",
+          "description": "A 1,500-litre tank with a row of public taps, opened for the community in Ninthavur. Residents can now drink and collect clean water right on their doorstep."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-02.jpg",
+            "alt": "Water Project at an Army Camp"
+          },
+          "meta": "11 July 2021 · Eastern Province",
+          "title": "Water Project at an Army Camp",
+          "description": "Foundation work for a 1,500-litre water supply, carried out together with camp officers and local volunteers."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-03.jpg",
+            "alt": "Siddha Ayurveda Base Hospital Tank"
+          },
+          "meta": "2020 · Base Hospital of Siddha Ayurveda",
+          "title": "Siddha Ayurveda Base Hospital Tank",
+          "description": "A 1,500-litre water point at the hospital so patients, visitors and staff always have safe drinking water."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-04.jpg",
+            "alt": "50,000 L Water Project, Huruwela"
+          },
+          "meta": "17 October 2021 · Huruwela",
+          "title": "50,000 L Water Project, Huruwela",
+          "description": "A 50,000-litre community water tank opened with the villagers. Children can now fill their buckets at the village tap."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-05.jpg",
+            "alt": "50,000 L Water Project, Rithithenna"
+          },
+          "meta": "16 October 2021 · Rithithenna",
+          "title": "50,000 L Water Project, Rithithenna",
+          "description": "A large community water tower with a public filling station. Families can now fill their containers close to home."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-06.jpg",
+            "alt": "5,000 L Water Tank, Sungavil"
+          },
+          "meta": "21 January 2022 · Sungavil",
+          "title": "5,000 L Water Tank, Sungavil",
+          "description": "A 5,000-litre tank opened for the people of Sungavil, giving a reliable supply through the dry months."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-07.jpg",
+            "alt": "50,000 L Water Project, Imbulpitiya"
+          },
+          "meta": "14 June 2022 · Imbulpitiya",
+          "title": "50,000 L Water Project, Imbulpitiya",
+          "description": "A 50,000-litre village water system handed over to the community at a public opening ceremony."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-08.jpg",
+            "alt": "50,000 L Water Project, Anuradhapura"
+          },
+          "meta": "August 2023 · Anuradhapura",
+          "title": "50,000 L Water Project, Anuradhapura",
+          "description": "Construction progress on a 50,000-litre water project. Donors received a first progress report with photos from the site."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-09.jpg",
+            "alt": "Water Filter for an Orphanage"
+          },
+          "meta": "8 December 2023 · Orphanage",
+          "title": "Water Filter for an Orphanage",
+          "description": "A purification unit installed so that the children at the orphanage drink clean, filtered water every day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-10.jpg",
+            "alt": "50,000 L Water Tank, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "50,000 L Water Tank, Deltota",
+          "description": "A 50,000-litre water tank opened in Deltota after more than a year of work, serving families across the village."
+        },
+        {
+          "image": {
+            "src": "pics/projects/water-11.jpg",
+            "alt": "2,000 L Water Tank, Aariyamam"
+          },
+          "meta": "2 October 2024 · Aariyamam",
+          "title": "2,000 L Water Tank, Aariyamam",
+          "description": "A 2,000-litre water tower opened with the local community and children, bringing clean water to a neighbourhood in need."
+        }
+      ],
+      "contactMessage": "Ask a question or pledge support for water projects.",
+      "goTo": "Go to Water →"
+    },
+    {
+      "key": "housing",
+      "page": "housing",
+      "title": "Housing & Reconditioning",
+      "href": "housing.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/housing-01.jpg",
+            "alt": "New Home, Rithithenna"
+          },
+          "meta": "10 June 2021 · Rithithenna",
+          "title": "New Home, Rithithenna",
+          "description": "A brand-new house built and handed over to a family in Rithithenna who were living in a temporary shelter."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-02.jpg",
+            "alt": "New Home, Attalachenai"
+          },
+          "meta": "11 June 2021 · Attalachenai",
+          "title": "New Home, Attalachenai",
+          "description": "A new house with proper doors, windows and a garden, handed over to the family at an opening ceremony."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-03.jpg",
+            "alt": "New Home, Sakath Nagar"
+          },
+          "meta": "12 June 2021 · Sakath Nagar, Eravur",
+          "title": "New Home, Sakath Nagar",
+          "description": "A completed family home opened with neighbours and our team, with the donor plaque at the entrance."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-04.jpg",
+            "alt": "New Home Handover"
+          },
+          "meta": "Sri Lanka",
+          "title": "New Home Handover",
+          "description": "A family receives the keys to their new home, built through the generosity of our donors."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-05.jpg",
+            "alt": "House Repair, Paragahadeniya"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "House Repair, Paragahadeniya",
+          "description": "A family house repaired and reopened with the mother and her children. The family now lives in a safe, dry home."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-06.jpg",
+            "alt": "House Reconditioning, Paragahadeniya"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "House Reconditioning, Paragahadeniya",
+          "description": "New ceilings, painted walls and repaired rooms turned an unsafe house into a comfortable home."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/housing.jpg",
+        "subtitle": "Safe homes for families living in unsafe conditions."
+      },
+      "about": {
+        "paragraphs": [
+          "Some families we meet live in houses with leaking roofs, cracked walls or no proper doors. Al-Noor builds new homes for the families in greatest need and repairs houses that are no longer safe.",
+          "Each house is handed over at a small opening ceremony with the family, neighbours and our team. The family's name plate and the donor's board stay on the house as a reminder of the support behind it."
+        ],
+        "highlights": [
+          {
+            "title": "New homes",
+            "description": "Complete houses built for families who have nowhere safe to live."
+          },
+          {
+            "title": "Repairs & reconditioning",
+            "description": "Roofs, walls, floors and ceilings fixed for vulnerable families."
+          },
+          {
+            "title": "Handover ceremonies",
+            "description": "Every home is opened together with the family and the community."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "6",
+            "label": "Homes featured on this page"
+          },
+          {
+            "value": "2021",
+            "label": "Handing over new homes since"
+          },
+          {
+            "value": "2024",
+            "label": "Latest house repair completed"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/housing-01.jpg",
+            "alt": "New Home, Rithithenna"
+          },
+          "meta": "10 June 2021 · Rithithenna",
+          "title": "New Home, Rithithenna",
+          "description": "A brand-new house built and handed over to a family in Rithithenna who were living in a temporary shelter."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-02.jpg",
+            "alt": "New Home, Attalachenai"
+          },
+          "meta": "11 June 2021 · Attalachenai",
+          "title": "New Home, Attalachenai",
+          "description": "A new house with proper doors, windows and a garden, handed over to the family at an opening ceremony."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-03.jpg",
+            "alt": "New Home, Sakath Nagar"
+          },
+          "meta": "12 June 2021 · Sakath Nagar, Eravur",
+          "title": "New Home, Sakath Nagar",
+          "description": "A completed family home opened with neighbours and our team, with the donor plaque at the entrance."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-04.jpg",
+            "alt": "New Home Handover"
+          },
+          "meta": "Sri Lanka",
+          "title": "New Home Handover",
+          "description": "A family receives the keys to their new home, built through the generosity of our donors."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-05.jpg",
+            "alt": "House Repair, Paragahadeniya"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "House Repair, Paragahadeniya",
+          "description": "A family house repaired and reopened with the mother and her children. The family now lives in a safe, dry home."
+        },
+        {
+          "image": {
+            "src": "pics/projects/housing-06.jpg",
+            "alt": "House Reconditioning, Paragahadeniya"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "House Reconditioning, Paragahadeniya",
+          "description": "New ceilings, painted walls and repaired rooms turned an unsafe house into a comfortable home."
+        }
+      ],
+      "contactMessage": "Ask how you can help rebuild or sponsor a family home.",
+      "goTo": "Go to Housing →"
+    },
+    {
+      "key": "orphanage",
+      "page": "orphanage",
+      "title": "Orphanage Sponsoring",
+      "href": "orphanage.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/orphanage-01.jpg",
+            "alt": "Orphanage Opening Ceremony"
+          },
+          "meta": "2 October 2019 · Sri Lanka",
+          "title": "Orphanage Opening Ceremony",
+          "description": "The official opening of our orphanage building, welcomed by the children, staff and guests."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-02.jpg",
+            "alt": "Welcome by the Children"
+          },
+          "meta": "2 October 2019 · Sri Lanka",
+          "title": "Welcome by the Children",
+          "description": "Children of the orphanage welcomed visiting donors with flags at the opening day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-03.jpg",
+            "alt": "Eid Clothing for 37 Orphans"
+          },
+          "meta": "9 May 2021 · Sri Lanka",
+          "title": "Eid Clothing for 37 Orphans",
+          "description": "37 orphans were taken shopping to choose their own new clothes for Eid, each with a gift pack."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-04.jpg",
+            "alt": "Ramadan Dress Donation"
+          },
+          "meta": "April 2022 · Sri Lanka",
+          "title": "Ramadan Dress Donation",
+          "description": "During Ramadan, orphans and their mothers chose new clothes for the coming Eid celebrations."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-05.jpg",
+            "alt": "Orphanage Sports Meet"
+          },
+          "meta": "10 June 2023 · Sri Lanka",
+          "title": "Orphanage Sports Meet",
+          "description": "A full day of games, races and prizes for the children, with trophies and prizes for the winners."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-06.jpg",
+            "alt": "Cash Support for Orphan Families"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "Cash Support for Orphan Families",
+          "description": "Cash support handed to mothers raising orphaned children, to help with food and school costs."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/orphanage.jpg",
+        "subtitle": "Food, education and care for orphaned children."
+      },
+      "about": {
+        "paragraphs": [
+          "Al-Noor runs and supports an orphanage where children receive a home, regular meals, schooling and Islamic education. We also support orphans who live with relatives in villages across the country.",
+          "Through the year we organise Eid clothing drives, Ramadan programmes, sports meets and cash support for families caring for orphans, so that no child feels forgotten."
+        ],
+        "highlights": [
+          {
+            "title": "Daily care",
+            "description": "A safe home, meals and schooling for the children at our orphanage."
+          },
+          {
+            "title": "Eid & Ramadan",
+            "description": "New clothes, food and special programmes during the holy month."
+          },
+          {
+            "title": "Family support",
+            "description": "Cash assistance for orphans growing up with relatives."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "2019",
+            "label": "Orphanage opened"
+          },
+          {
+            "value": "37",
+            "label": "Orphans given new Eid clothes in 2021"
+          },
+          {
+            "value": "6",
+            "label": "Programmes featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/orphanage-01.jpg",
+            "alt": "Orphanage Opening Ceremony"
+          },
+          "meta": "2 October 2019 · Sri Lanka",
+          "title": "Orphanage Opening Ceremony",
+          "description": "The official opening of our orphanage building, welcomed by the children, staff and guests."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-02.jpg",
+            "alt": "Welcome by the Children"
+          },
+          "meta": "2 October 2019 · Sri Lanka",
+          "title": "Welcome by the Children",
+          "description": "Children of the orphanage welcomed visiting donors with flags at the opening day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-03.jpg",
+            "alt": "Eid Clothing for 37 Orphans"
+          },
+          "meta": "9 May 2021 · Sri Lanka",
+          "title": "Eid Clothing for 37 Orphans",
+          "description": "37 orphans were taken shopping to choose their own new clothes for Eid, each with a gift pack."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-04.jpg",
+            "alt": "Ramadan Dress Donation"
+          },
+          "meta": "April 2022 · Sri Lanka",
+          "title": "Ramadan Dress Donation",
+          "description": "During Ramadan, orphans and their mothers chose new clothes for the coming Eid celebrations."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-05.jpg",
+            "alt": "Orphanage Sports Meet"
+          },
+          "meta": "10 June 2023 · Sri Lanka",
+          "title": "Orphanage Sports Meet",
+          "description": "A full day of games, races and prizes for the children, with trophies and prizes for the winners."
+        },
+        {
+          "image": {
+            "src": "pics/projects/orphanage-06.jpg",
+            "alt": "Cash Support for Orphan Families"
+          },
+          "meta": "2 October 2024 · Paragahadeniya, Kurunegala",
+          "title": "Cash Support for Orphan Families",
+          "description": "Cash support handed to mothers raising orphaned children, to help with food and school costs."
+        }
+      ],
+      "contactMessage": "Learn how to sponsor a child or support an entire home.",
+      "goTo": "Go to Orphanage →"
+    },
+    {
+      "key": "cows",
+      "page": "cows",
+      "title": "Cow Donations & Sacrifices",
+      "href": "cows.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/cows-01.jpg",
+            "alt": "30 Milk Cows for Poor Families"
+          },
+          "meta": "1 July 2020 · Sri Lanka",
+          "title": "30 Milk Cows for Poor Families",
+          "description": "Thirty milk cows given to families with no steady income. The cows provide milk for the children and a daily income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-02.jpg",
+            "alt": "Qurban: 5 Cows at Raxapana Masjid"
+          },
+          "meta": "21 July 2021 · Raxapana",
+          "title": "Qurban: 5 Cows at Raxapana Masjid",
+          "description": "Five cows sacrificed for Eid al-Adha, with the meat shared among poor families in the village."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-03.jpg",
+            "alt": "50 Goats Aqeeqah, Kalmunai"
+          },
+          "meta": "29 December 2021 · Kalmunai & Dargatown",
+          "title": "50 Goats Aqeeqah, Kalmunai",
+          "description": "Fifty goats for Aqeeqah, with the meat distributed to families in Kalmunai and Dargatown."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-04.jpg",
+            "alt": "Milk Cow, Paragahadeniya"
+          },
+          "meta": "18 August 2022 · Paragahadeniya, Kurunegala",
+          "title": "Milk Cow, Paragahadeniya",
+          "description": "A milking cow given to a family, giving them milk at home and a small income from selling the surplus."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-05.jpg",
+            "alt": "6 Cows, Kahatowita"
+          },
+          "meta": "22 December 2023 · Kahatowita, Gampaha",
+          "title": "6 Cows, Kahatowita",
+          "description": "Six cows given to families in Kahatowita as a sustainable source of milk and income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-06.jpg",
+            "alt": "Milk Cow, Elabadagama"
+          },
+          "meta": "25 April 2024 · Elabadagama",
+          "title": "Milk Cow, Elabadagama",
+          "description": "A family receives cows to start their own small dairy at home."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/cows.jpg",
+        "subtitle": "Livestock that gives families a lasting income."
+      },
+      "about": {
+        "paragraphs": [
+          "A milk cow can change a family's future. The milk feeds the children, and what is left over is sold for a daily income. Calves born later can be raised or sold, so the gift keeps growing.",
+          "Each year we also carry out Qurban (Udhiyah) and Aqeeqah sacrifices on behalf of donors, and distribute the meat to poor families in villages across Sri Lanka."
+        ],
+        "highlights": [
+          {
+            "title": "Milk cows",
+            "description": "Dairy cows given to poor families for a daily income from milk."
+          },
+          {
+            "title": "Goat farming",
+            "description": "Goats that families can breed and grow into a small business."
+          },
+          {
+            "title": "Qurban & Aqeeqah",
+            "description": "Sacrifices carried out for donors, with meat shared with the needy."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "30",
+            "label": "Milk cows given in a single 2020 project"
+          },
+          {
+            "value": "60",
+            "label": "Goats sacrificed for Qurban in 2022"
+          },
+          {
+            "value": "6",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/cows-01.jpg",
+            "alt": "30 Milk Cows for Poor Families"
+          },
+          "meta": "1 July 2020 · Sri Lanka",
+          "title": "30 Milk Cows for Poor Families",
+          "description": "Thirty milk cows given to families with no steady income. The cows provide milk for the children and a daily income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-02.jpg",
+            "alt": "Qurban: 5 Cows at Raxapana Masjid"
+          },
+          "meta": "21 July 2021 · Raxapana",
+          "title": "Qurban: 5 Cows at Raxapana Masjid",
+          "description": "Five cows sacrificed for Eid al-Adha, with the meat shared among poor families in the village."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-03.jpg",
+            "alt": "50 Goats Aqeeqah, Kalmunai"
+          },
+          "meta": "29 December 2021 · Kalmunai & Dargatown",
+          "title": "50 Goats Aqeeqah, Kalmunai",
+          "description": "Fifty goats for Aqeeqah, with the meat distributed to families in Kalmunai and Dargatown."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-04.jpg",
+            "alt": "Milk Cow, Paragahadeniya"
+          },
+          "meta": "18 August 2022 · Paragahadeniya, Kurunegala",
+          "title": "Milk Cow, Paragahadeniya",
+          "description": "A milking cow given to a family, giving them milk at home and a small income from selling the surplus."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-05.jpg",
+            "alt": "6 Cows, Kahatowita"
+          },
+          "meta": "22 December 2023 · Kahatowita, Gampaha",
+          "title": "6 Cows, Kahatowita",
+          "description": "Six cows given to families in Kahatowita as a sustainable source of milk and income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/cows-06.jpg",
+            "alt": "Milk Cow, Elabadagama"
+          },
+          "meta": "25 April 2024 · Elabadagama",
+          "title": "Milk Cow, Elabadagama",
+          "description": "A family receives cows to start their own small dairy at home."
+        }
+      ],
+      "contactMessage": "Discuss sponsoring a cow or arranging Qurbani through Al-Noor.",
+      "goTo": "Go to Cow →"
+    },
+    {
+      "key": "medical",
+      "page": "medical",
+      "title": "Health & Medical Aid",
+      "href": "medical.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/medical-01.jpg",
+            "alt": "Dialysis Machine, Ragama Hospital"
+          },
+          "meta": "January 2020 · Ragama, Gampaha",
+          "title": "Dialysis Machine, Ragama Hospital",
+          "description": "A dialysis machine donated to the hospital's kidney unit, giving more patients access to treatment."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-02.jpg",
+            "alt": "Oxygen Machines, Ninthavur Base Hospital"
+          },
+          "meta": "11 July 2021 · Ninthavur, Ampara",
+          "title": "Oxygen Machines, Ninthavur Base Hospital",
+          "description": "Oxygen equipment handed over to the hospital during the COVID-19 pandemic."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-03.jpg",
+            "alt": "Eye Camp"
+          },
+          "meta": "2 October 2021 · Sri Lanka",
+          "title": "Eye Camp",
+          "description": "An eye camp where patients were examined and those with cataracts were selected for surgery."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-04.jpg",
+            "alt": "Eye Surgeries"
+          },
+          "meta": "25 January 2022 · Sri Lanka",
+          "title": "Eye Surgeries",
+          "description": "Elderly patients received cataract surgery and lens transplants, free of charge."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-05.jpg",
+            "alt": "Hospital Mattresses, Wathupitiwala"
+          },
+          "meta": "5 January 2022 · Wathupitiwala Hospital, Gampaha",
+          "title": "Hospital Mattresses, Wathupitiwala",
+          "description": "New mattresses and bedding donated to the hospital wards."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-06.jpg",
+            "alt": "Dialysis Support, Colombo"
+          },
+          "meta": "11 January 2024 · Colombo",
+          "title": "Dialysis Support, Colombo",
+          "description": "Supporting kidney patients who need regular dialysis treatment."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-07.jpg",
+            "alt": "Eye Operations"
+          },
+          "meta": "2023 · Sri Lanka",
+          "title": "Eye Operations",
+          "description": "Another round of eye operations, giving patients their sight back."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/medical.jpg",
+        "subtitle": "Treatment and equipment for those who cannot afford care."
+      },
+      "about": {
+        "paragraphs": [
+          "Many families cannot afford surgery or long-term treatment. Al-Noor funds cataract and eye operations, donates dialysis and oxygen machines to government hospitals, and supplies hospitals with essential equipment.",
+          "Our eye camps screen patients from rural areas and arrange surgery for those who need it, so that elderly people can see clearly again."
+        ],
+        "highlights": [
+          {
+            "title": "Eye surgeries",
+            "description": "Cataract operations and lens transplants for elderly patients."
+          },
+          {
+            "title": "Hospital equipment",
+            "description": "Dialysis machines, oxygen machines and beds for public hospitals."
+          },
+          {
+            "title": "Patient support",
+            "description": "Help with treatment costs for patients with serious illness."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "2020",
+            "label": "Donating hospital equipment since"
+          },
+          {
+            "value": "3+",
+            "label": "Hospitals supported with major equipment"
+          },
+          {
+            "value": "7",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/medical-01.jpg",
+            "alt": "Dialysis Machine, Ragama Hospital"
+          },
+          "meta": "January 2020 · Ragama, Gampaha",
+          "title": "Dialysis Machine, Ragama Hospital",
+          "description": "A dialysis machine donated to the hospital's kidney unit, giving more patients access to treatment."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-02.jpg",
+            "alt": "Oxygen Machines, Ninthavur Base Hospital"
+          },
+          "meta": "11 July 2021 · Ninthavur, Ampara",
+          "title": "Oxygen Machines, Ninthavur Base Hospital",
+          "description": "Oxygen equipment handed over to the hospital during the COVID-19 pandemic."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-03.jpg",
+            "alt": "Eye Camp"
+          },
+          "meta": "2 October 2021 · Sri Lanka",
+          "title": "Eye Camp",
+          "description": "An eye camp where patients were examined and those with cataracts were selected for surgery."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-04.jpg",
+            "alt": "Eye Surgeries"
+          },
+          "meta": "25 January 2022 · Sri Lanka",
+          "title": "Eye Surgeries",
+          "description": "Elderly patients received cataract surgery and lens transplants, free of charge."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-05.jpg",
+            "alt": "Hospital Mattresses, Wathupitiwala"
+          },
+          "meta": "5 January 2022 · Wathupitiwala Hospital, Gampaha",
+          "title": "Hospital Mattresses, Wathupitiwala",
+          "description": "New mattresses and bedding donated to the hospital wards."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-06.jpg",
+            "alt": "Dialysis Support, Colombo"
+          },
+          "meta": "11 January 2024 · Colombo",
+          "title": "Dialysis Support, Colombo",
+          "description": "Supporting kidney patients who need regular dialysis treatment."
+        },
+        {
+          "image": {
+            "src": "pics/projects/medical-07.jpg",
+            "alt": "Eye Operations"
+          },
+          "meta": "2023 · Sri Lanka",
+          "title": "Eye Operations",
+          "description": "Another round of eye operations, giving patients their sight back."
+        }
+      ],
+      "contactMessage": "Ask about funding a patient, equipment, or a full medical campaign.",
+      "goTo": "Go to Health →"
+    },
+    {
+      "key": "education",
+      "page": "education",
+      "title": "Educational Projects",
+      "href": "education.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/education-01.jpg",
+            "alt": "Students Sponsorship, Paragahadeniya"
+          },
+          "meta": "11 August 2021 · Paragahadeniya, Kurunegala",
+          "title": "Students Sponsorship, Paragahadeniya",
+          "description": "Students received sponsorship certificates under our student support programme."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-02.jpg",
+            "alt": "School Building, Enthuruthenna"
+          },
+          "meta": "23 March 2023 · Enthuruthenna",
+          "title": "School Building, Enthuruthenna",
+          "description": "Work begins on a new school building to give village children proper classrooms."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-03.jpg",
+            "alt": "Student Scholarships"
+          },
+          "meta": "16 November 2023 · Sri Lanka",
+          "title": "Student Scholarships",
+          "description": "Scholarships for students from low-income families, to help with books, fees and travel."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-04.jpg",
+            "alt": "Quran Circle, Kalpitiya"
+          },
+          "meta": "29 December 2023 · Kalpitiya, Puttalam",
+          "title": "Quran Circle, Kalpitiya",
+          "description": "Students of our Kalpitiya Halaqah proudly hold their copies of the Quran."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-05.jpg",
+            "alt": "Quran Halaqah"
+          },
+          "meta": "1 January 2024 · Sri Lanka",
+          "title": "Quran Halaqah",
+          "description": "Children reciting in one of the Quran circles we support."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/education.jpg",
+        "subtitle": "Investing in children through schooling and Quran education."
+      },
+      "about": {
+        "paragraphs": [
+          "Education is the surest way out of poverty. Al-Noor sponsors students from poor families, funds Quran memorisation circles (Halaqat al-Quran) and helps build classrooms in under-served areas.",
+          "Sponsored students receive regular support for school fees, books and uniforms, and we follow up with progress reports for our donors."
+        ],
+        "highlights": [
+          {
+            "title": "Student sponsorship",
+            "description": "Monthly support for students from poor families."
+          },
+          {
+            "title": "Quran circles",
+            "description": "Halaqat al-Quran where children learn and memorise the Quran."
+          },
+          {
+            "title": "School buildings",
+            "description": "New classrooms and facilities for village schools."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "2018",
+            "label": "Running Quran circles since"
+          },
+          {
+            "value": "13",
+            "label": "Scholarship handovers in late 2023"
+          },
+          {
+            "value": "5",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/education-01.jpg",
+            "alt": "Students Sponsorship, Paragahadeniya"
+          },
+          "meta": "11 August 2021 · Paragahadeniya, Kurunegala",
+          "title": "Students Sponsorship, Paragahadeniya",
+          "description": "Students received sponsorship certificates under our student support programme."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-02.jpg",
+            "alt": "School Building, Enthuruthenna"
+          },
+          "meta": "23 March 2023 · Enthuruthenna",
+          "title": "School Building, Enthuruthenna",
+          "description": "Work begins on a new school building to give village children proper classrooms."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-03.jpg",
+            "alt": "Student Scholarships"
+          },
+          "meta": "16 November 2023 · Sri Lanka",
+          "title": "Student Scholarships",
+          "description": "Scholarships for students from low-income families, to help with books, fees and travel."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-04.jpg",
+            "alt": "Quran Circle, Kalpitiya"
+          },
+          "meta": "29 December 2023 · Kalpitiya, Puttalam",
+          "title": "Quran Circle, Kalpitiya",
+          "description": "Students of our Kalpitiya Halaqah proudly hold their copies of the Quran."
+        },
+        {
+          "image": {
+            "src": "pics/projects/education-05.jpg",
+            "alt": "Quran Halaqah"
+          },
+          "meta": "1 January 2024 · Sri Lanka",
+          "title": "Quran Halaqah",
+          "description": "Children reciting in one of the Quran circles we support."
+        }
+      ],
+      "contactMessage": "Ask about sponsoring a student, a classroom, or a full school kit drive.",
+      "goTo": "Go to Educational →"
+    },
+    {
+      "key": "mosques",
+      "page": "mosques",
+      "title": "Building Mosques",
+      "href": "mosques.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/mosques-01.jpg",
+            "alt": "Opening of Masjid Latheefa, Eravur"
+          },
+          "meta": "2018 · Eravur, Batticaloa",
+          "title": "Opening of Masjid Latheefa, Eravur",
+          "description": "The opening of Masjid Latheefa, attended by visiting donors and the local community."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-02.jpg",
+            "alt": "Masjid Bilal, Eravur"
+          },
+          "meta": "June 2021 · Eravur, Batticaloa",
+          "title": "Masjid Bilal, Eravur",
+          "description": "Construction of Masjid Bilal, a new mosque for a growing community in Eravur."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-03.jpg",
+            "alt": "Masjid Qubha, Kalpitiya"
+          },
+          "meta": "8 December 2023 · Kalpitiya, Puttalam",
+          "title": "Masjid Qubha, Kalpitiya",
+          "description": "One year after completion, the mosque is in daily use for prayers. Donors received a follow-up report."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-04.jpg",
+            "alt": "Village Mosque"
+          },
+          "meta": "Sri Lanka",
+          "title": "Village Mosque",
+          "description": "A completed mosque, decorated for its opening day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-05.jpg",
+            "alt": "Masjid Construction, Anuradhapura"
+          },
+          "meta": "August 2023 · Anuradhapura",
+          "title": "Masjid Construction, Anuradhapura",
+          "description": "Foundation work for a new mosque. Donors received the first progress report."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-06.jpg",
+            "alt": "Masjid Repair, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "Masjid Repair, Deltota",
+          "description": "Floor and wall repairs to restore a village mosque in Deltota."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/mosques.jpg",
+        "subtitle": "Places of prayer, learning and community."
+      },
+      "about": {
+        "paragraphs": [
+          "In many villages the nearest mosque is far away or in poor condition. Al-Noor builds new mosques and repairs old ones so that communities have a proper place to pray, learn and gather.",
+          "A mosque is more than a building: it hosts Quran classes, community meetings and support for the poor. We report back to donors as construction progresses and again after the mosque is in use."
+        ],
+        "highlights": [
+          {
+            "title": "New mosques",
+            "description": "Construction from the foundation to the opening day."
+          },
+          {
+            "title": "Repairs",
+            "description": "Floors, walls and roofs repaired in ageing village mosques."
+          },
+          {
+            "title": "Donor reports",
+            "description": "Progress reports at each stage, and again one year later."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "2018",
+            "label": "Building mosques since"
+          },
+          {
+            "value": "1 year",
+            "label": "Follow-up report after completion"
+          },
+          {
+            "value": "6",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/mosques-01.jpg",
+            "alt": "Opening of Masjid Latheefa, Eravur"
+          },
+          "meta": "2018 · Eravur, Batticaloa",
+          "title": "Opening of Masjid Latheefa, Eravur",
+          "description": "The opening of Masjid Latheefa, attended by visiting donors and the local community."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-02.jpg",
+            "alt": "Masjid Bilal, Eravur"
+          },
+          "meta": "June 2021 · Eravur, Batticaloa",
+          "title": "Masjid Bilal, Eravur",
+          "description": "Construction of Masjid Bilal, a new mosque for a growing community in Eravur."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-03.jpg",
+            "alt": "Masjid Qubha, Kalpitiya"
+          },
+          "meta": "8 December 2023 · Kalpitiya, Puttalam",
+          "title": "Masjid Qubha, Kalpitiya",
+          "description": "One year after completion, the mosque is in daily use for prayers. Donors received a follow-up report."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-04.jpg",
+            "alt": "Village Mosque"
+          },
+          "meta": "Sri Lanka",
+          "title": "Village Mosque",
+          "description": "A completed mosque, decorated for its opening day."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-05.jpg",
+            "alt": "Masjid Construction, Anuradhapura"
+          },
+          "meta": "August 2023 · Anuradhapura",
+          "title": "Masjid Construction, Anuradhapura",
+          "description": "Foundation work for a new mosque. Donors received the first progress report."
+        },
+        {
+          "image": {
+            "src": "pics/projects/mosques-06.jpg",
+            "alt": "Masjid Repair, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "Masjid Repair, Deltota",
+          "description": "Floor and wall repairs to restore a village mosque in Deltota."
+        }
+      ],
+      "contactMessage": "Ask about sponsoring a prayer hall, wudu area, or classroom.",
+      "goTo": "Go to Building →"
+    },
+    {
+      "key": "social",
+      "page": "social",
+      "title": "Social Projects",
+      "href": "social.html",
+      "projects": [
+        {
+          "image": {
+            "src": "pics/projects/social-01.jpg",
+            "alt": "COVID-19 Food Packs, Wellawatte"
+          },
+          "meta": "26 January 2021 · Wellawatte, Colombo",
+          "title": "COVID-19 Food Packs, Wellawatte",
+          "description": "Food packs delivered to families who lost their income during the COVID-19 lockdowns."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-02.jpg",
+            "alt": "Support for 40 Poor Families"
+          },
+          "meta": "4 January 2022 · Sri Lanka",
+          "title": "Support for 40 Poor Families",
+          "description": "Support handed to forty families in need in our Usrah Faqeerah (poor families) programme."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-03.jpg",
+            "alt": "Shop Grant, Paragahadeniya"
+          },
+          "meta": "18 August 2022 · Paragahadeniya, Kurunegala",
+          "title": "Shop Grant, Paragahadeniya",
+          "description": "A small village shop set up and stocked so the family can earn a daily income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-04.jpg",
+            "alt": "Ramadan Food Packs"
+          },
+          "meta": "28 March 2023 · Sri Lanka",
+          "title": "Ramadan Food Packs",
+          "description": "Ramadan food packs prepared for poor families, part of a Ramadan campaign with our partners in Kuwait."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-05.jpg",
+            "alt": "Grocery Shop, Kahatowita"
+          },
+          "meta": "22 December 2023 · Kahatowita, Gampaha",
+          "title": "Grocery Shop, Kahatowita",
+          "description": "A fully stocked grocery shop handed over to a family as a sustainable business."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-06.jpg",
+            "alt": "Ramadan Food Packs"
+          },
+          "meta": "21 March 2024 · Sri Lanka",
+          "title": "Ramadan Food Packs",
+          "description": "Rice and essentials handed out to families ahead of Ramadan."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-07.jpg",
+            "alt": "Wedding Support, Badulla"
+          },
+          "meta": "19 May 2024 · Badulla",
+          "title": "Wedding Support, Badulla",
+          "description": "Helping a young couple from a poor family marry with dignity."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-01.jpg",
+            "alt": "Foundation Stone, Hithayapuram"
+          },
+          "meta": "10 July 2021 · Hithayapuram",
+          "title": "Foundation Stone, Hithayapuram",
+          "description": "The foundation stone laid for a 50,000-litre village water project, with local leaders and officials."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-02.jpg",
+            "alt": "Ground-breaking, Deltota"
+          },
+          "meta": "7 December 2022 · Deltota, Kandy",
+          "title": "Ground-breaking, Deltota",
+          "description": "Children and elders laid the first bricks for the Deltota 50,000-litre water project."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-03.jpg",
+            "alt": "Road Project, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "Road Project, Deltota",
+          "description": "Foundation ceremony for a new access road for the village of Deltota."
+        }
+      ],
+      "hero": {
+        "image": "pics/heroes/social.jpg",
+        "subtitle": "Support for families and community projects that improve everyday life."
+      },
+      "about": {
+        "paragraphs": [
+          "Al-Noor supports families through hard times and helps communities build a better future. We distribute food packs during Ramadan and emergencies, give shop grants and equipment to widows and poor families, and support village water and road projects.",
+          "From practical help for families to shared community facilities, these projects improve daily life and create lasting opportunities."
+        ],
+        "highlights": [
+          {
+            "title": "Food packs",
+            "description": "Ramadan and emergency food packs for poor families."
+          },
+          {
+            "title": "Shop grants",
+            "description": "Stock and setup for small shops run by widows and poor families."
+          },
+          {
+            "title": "Family support",
+            "description": "Help for poor families, weddings and other urgent needs."
+          },
+          {
+            "title": "Community projects",
+            "description": "Village water schemes and access roads that serve whole communities."
+          }
+        ]
+      },
+      "snapshot": {
+        "description": "A snapshot of this programme, based on the projects in our photo archive.",
+        "stats": [
+          {
+            "value": "2018",
+            "label": "Distributing food packs since"
+          },
+          {
+            "value": "40",
+            "label": "Families supported in one January 2022 project"
+          },
+          {
+            "value": "10",
+            "label": "Projects featured on this page"
+          }
+        ]
+      },
+      "completedProjects": [
+        {
+          "image": {
+            "src": "pics/projects/social-01.jpg",
+            "alt": "COVID-19 Food Packs, Wellawatte"
+          },
+          "meta": "26 January 2021 · Wellawatte, Colombo",
+          "title": "COVID-19 Food Packs, Wellawatte",
+          "description": "Food packs delivered to families who lost their income during the COVID-19 lockdowns."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-02.jpg",
+            "alt": "Support for 40 Poor Families"
+          },
+          "meta": "4 January 2022 · Sri Lanka",
+          "title": "Support for 40 Poor Families",
+          "description": "Support handed to forty families in need in our Usrah Faqeerah (poor families) programme."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-03.jpg",
+            "alt": "Shop Grant, Paragahadeniya"
+          },
+          "meta": "18 August 2022 · Paragahadeniya, Kurunegala",
+          "title": "Shop Grant, Paragahadeniya",
+          "description": "A small village shop set up and stocked so the family can earn a daily income."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-04.jpg",
+            "alt": "Ramadan Food Packs"
+          },
+          "meta": "28 March 2023 · Sri Lanka",
+          "title": "Ramadan Food Packs",
+          "description": "Ramadan food packs prepared for poor families, part of a Ramadan campaign with our partners in Kuwait."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-05.jpg",
+            "alt": "Grocery Shop, Kahatowita"
+          },
+          "meta": "22 December 2023 · Kahatowita, Gampaha",
+          "title": "Grocery Shop, Kahatowita",
+          "description": "A fully stocked grocery shop handed over to a family as a sustainable business."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-06.jpg",
+            "alt": "Ramadan Food Packs"
+          },
+          "meta": "21 March 2024 · Sri Lanka",
+          "title": "Ramadan Food Packs",
+          "description": "Rice and essentials handed out to families ahead of Ramadan."
+        },
+        {
+          "image": {
+            "src": "pics/projects/social-07.jpg",
+            "alt": "Wedding Support, Badulla"
+          },
+          "meta": "19 May 2024 · Badulla",
+          "title": "Wedding Support, Badulla",
+          "description": "Helping a young couple from a poor family marry with dignity."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-01.jpg",
+            "alt": "Foundation Stone, Hithayapuram"
+          },
+          "meta": "10 July 2021 · Hithayapuram",
+          "title": "Foundation Stone, Hithayapuram",
+          "description": "The foundation stone laid for a 50,000-litre village water project, with local leaders and officials."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-02.jpg",
+            "alt": "Ground-breaking, Deltota"
+          },
+          "meta": "7 December 2022 · Deltota, Kandy",
+          "title": "Ground-breaking, Deltota",
+          "description": "Children and elders laid the first bricks for the Deltota 50,000-litre water project."
+        },
+        {
+          "image": {
+            "src": "pics/projects/development-03.jpg",
+            "alt": "Road Project, Deltota"
+          },
+          "meta": "21 February 2024 · Deltota, Kandy",
+          "title": "Road Project, Deltota",
+          "description": "Foundation ceremony for a new access road for the village of Deltota."
+        }
+      ],
+      "contactMessage": "Learn how to fund a family grant or emergency response package.",
+      "goTo": "Go to Social →"
+    }
+  ],
+  "about": {
+    "title": "Our Journey",
+    "subtitle": "Serving families across Sri Lanka, one village at a time.",
+    "storyHeading": "Our Story",
+    "storyParagraphs": [
+      "Founded in 2016, Al-Noor Charity Organization works with the poorest communities in Sri Lanka, in villages and towns from Eravur and Ninthavur in the east to Kalpitiya in the west and Deltota in the hills. Our team visits villages, distributes Ramadan food packs and opens tube wells.",
+      "Since then the work has grown into eight programmes: water projects, housing, an orphanage, livestock, medical aid, education, mosques and social support. Much of it is funded by generous donors and partner charities in Kuwait, including Al Najat Charity, while Al-Noor plans, implements and supervises every project on the ground.",
+      "Each project is photographed and filmed from the first visit to the opening day, and donors receive reports, often including a follow-up a year later, so they can see exactly what their gift achieved."
+    ],
+    "storyImage": {
+      "src": "pics/about-story.jpg",
+      "alt": "Children receiving gift packs from Al-Noor"
+    },
+    "founder": {
+      "image": {
+        "src": "pics/rifky.png",
+        "alt": "Dr. Rifky Ramzan, founder of Al-Noor Charity Organization"
+      },
+      "eyebrow": "Our Founder",
+      "name": "Dr. Rifky Ramzan",
+      "description": "Founder of Al-Noor Charity Organization"
+    },
+    "mission": [
+      {
+        "icon": "fas fa-bullseye",
+        "title": "Our Mission",
+        "description": "To implement high-impact social and development projects that provide immediate relief and long-term sustainability to impoverished communities across Sri Lanka."
+      },
+      {
+        "icon": "fas fa-eye",
+        "title": "Our Vision",
+        "description": "To see a Sri Lanka where every individual has access to clean water, safe shelter, and the opportunity to thrive through quality education and healthcare."
+      }
+    ]
+  }
+}

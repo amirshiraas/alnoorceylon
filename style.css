@@ -149,6 +149,18 @@ nav {
     transition: all 0.3s ease;
 }
 
+.hamburger-menu.active span:first-child {
+    transform: rotate(45deg) translateY(10px);
+}
+
+.hamburger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger-menu.active span:last-child {
+    transform: rotate(-45deg) translateY(-10px);
+}
+
 /* Mobile Sidebar Menu */
 .mobile-sidebar {
     display: none;
