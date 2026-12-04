@@ -4,8 +4,8 @@ export default function SiteHeader({ activePage, contactHref }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const links = [
     { href: "/home", title: "Home", page: "home" },
-    { href: "project.html", title: "Our Projects", page: "project" },
-    { href: "about.html", title: "About Us", page: "about" },
+    { href: "/project", title: "Our Projects", page: "project" },
+    { href: "/about", title: "About Us", page: "about" },
   ];
 
   function closeSidebar() {

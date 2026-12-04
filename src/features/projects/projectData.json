@@ -10,7 +10,7 @@
         },
         "title": "Water Wells & Filters",
         "description": "Community water tanks, tube wells and purification units that bring safe drinking water to villages, schools and hospitals.",
-        "href": "water-well.html"
+        "href": "/water-well"
       },
       {
         "image": {
@@ -19,7 +19,7 @@
         },
         "title": "Housing & Reconditioning",
         "description": "Building new homes and repairing damaged houses so families can live safely and with dignity.",
-        "href": "housing.html"
+        "href": "/housing"
       },
       {
         "image": {
@@ -28,7 +28,7 @@
         },
         "title": "Orphanage Sponsoring",
         "description": "Supporting orphaned children with a safe home, clothing, food, education and moments of joy.",
-        "href": "orphanage.html"
+        "href": "/orphanage"
       },
       {
         "image": {
@@ -37,7 +37,7 @@
         },
         "title": "Cow Donations & Sacrifices",
         "description": "Milk cows and goats that give poor families an income, plus Qurban and Aqeeqah meat distribution.",
-        "href": "cows.html"
+        "href": "/cows"
       },
       {
         "image": {
@@ -46,7 +46,7 @@
         },
         "title": "Health & Medical Aid",
         "description": "Eye surgeries, dialysis machines, hospital equipment and treatment costs for patients in need.",
-        "href": "medical.html"
+        "href": "/medical"
       },
       {
         "image": {
@@ -55,7 +55,7 @@
         },
         "title": "Educational Projects",
         "description": "Student sponsorships, Quran classes (Halaqat) and school buildings for children in poor communities.",
-        "href": "education.html"
+        "href": "/education"
       },
       {
         "image": {
@@ -64,7 +64,7 @@
         },
         "title": "Building Mosques",
         "description": "Building and repairing mosques that serve as centres for prayer, learning and community life.",
-        "href": "mosques.html"
+        "href": "/mosques"
       },
       {
         "image": {
@@ -73,7 +73,7 @@
         },
         "title": "Social Projects",
         "description": "Food packs, family support and community projects that strengthen everyday life across Sri Lanka.",
-        "href": "social.html"
+        "href": "/social"
       }
     ]
   },
@@ -86,7 +86,7 @@
       "key": "water",
       "page": "water-well",
       "title": "Water Wells & Filters",
-      "href": "water-well.html",
+      "href": "/water-well",
       "projects": [
         {
           "image": {
@@ -337,7 +337,7 @@
       "key": "housing",
       "page": "housing",
       "title": "Housing & Reconditioning",
-      "href": "housing.html",
+      "href": "/housing",
       "projects": [
         {
           "image": {
@@ -498,7 +498,7 @@
       "key": "orphanage",
       "page": "orphanage",
       "title": "Orphanage Sponsoring",
-      "href": "orphanage.html",
+      "href": "/orphanage",
       "projects": [
         {
           "image": {
@@ -659,7 +659,7 @@
       "key": "cows",
       "page": "cows",
       "title": "Cow Donations & Sacrifices",
-      "href": "cows.html",
+      "href": "/cows",
       "projects": [
         {
           "image": {
@@ -820,7 +820,7 @@
       "key": "medical",
       "page": "medical",
       "title": "Health & Medical Aid",
-      "href": "medical.html",
+      "href": "/medical",
       "projects": [
         {
           "image": {
@@ -999,7 +999,7 @@
       "key": "education",
       "page": "education",
       "title": "Educational Projects",
-      "href": "education.html",
+      "href": "/education",
       "projects": [
         {
           "image": {
@@ -1142,7 +1142,7 @@
       "key": "mosques",
       "page": "mosques",
       "title": "Building Mosques",
-      "href": "mosques.html",
+      "href": "/mosques",
       "projects": [
         {
           "image": {
@@ -1303,7 +1303,7 @@
       "key": "social",
       "page": "social",
       "title": "Social Projects",
-      "href": "social.html",
+      "href": "/social",
       "projects": [
         {
           "image": {

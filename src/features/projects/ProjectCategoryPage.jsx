@@ -41,7 +41,7 @@ export default function ProjectCategoryPage({ category, onOpenDonation }) {
       </header>
 
       <div className="back-button-container">
-        <a href="project.html" className="back-button">
+        <a href="/project" className="back-button">
           <i className="fas fa-arrow-left" aria-hidden="true" /> Back to Projects
         </a>
       </div>
