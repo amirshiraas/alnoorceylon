@@ -61,7 +61,7 @@ export const impactReport = {
       items: [
         { count: "10,000+", label: "Iftars", projectKey: "social" },
         { count: "5,000+", label: "Zakat al-Fitr", projectKey: "social" },
-        { count: "+", label: "Ramadan food packs", projectKey: "social" },
+        { count: "8000+", label: "Ramadan food packs", projectKey: "social" },
       ],
     },
     {

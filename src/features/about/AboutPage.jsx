@@ -16,28 +16,6 @@ export default function AboutPage() {
         </div>
       </header>
 
-      <section className="story-section">
-        <div className="container">
-          <div className="story-grid">
-            <div className="story-text">
-              <h2>{aboutContent.storyHeading}</h2>
-              {aboutContent.storyParagraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
-            <div className="story-image">
-              <img
-                src={assetPath(aboutContent.storyImage.src)}
-                alt={aboutContent.storyImage.alt}
-                className="rounded-img"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="team-section">
         <div className="container">
           <div className="section-title">
@@ -74,6 +52,28 @@ export default function AboutPage() {
                 </p>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="story-section">
+        <div className="container">
+          <div className="story-grid">
+            <div className="story-text">
+              <h2>{aboutContent.storyHeading}</h2>
+              {aboutContent.storyParagraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
+            <div className="story-image">
+              <img
+                src={assetPath(aboutContent.storyImage.src)}
+                alt={aboutContent.storyImage.alt}
+                className="rounded-img"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
           </div>
         </div>
       </section>
