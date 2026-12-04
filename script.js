@@ -145,7 +145,6 @@ const projectCategories = [
     'Health & Medical Aid',
     'Educational Projects',
     'Building Mosques',
-    'Development Projects',
     'Social Projects'
 ];
 
