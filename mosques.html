@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Mosques | Al-Noor Charity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="pics/al-noor-logo.png" alt="Al-Noor Logo" class="nav-logo-img">
+            <div>AL-NOOR <span>CHARITY ORGANIZATION</span></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html" style="color: var(--primary-blue);">Our Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#" class="btn-donate" onclick="openDonationModal(); return false;">Donate Now</a></li>
+        </ul>
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <a href="index.html" class="sidebar-link">Home</a>
+        <a href="project.html" class="sidebar-link">Our Projects</a>
+        <a href="about.html" class="sidebar-link">About Us</a>
+        <a href="#" class="sidebar-link btn-donate" onclick="openDonationModal(); return false;">Donate Now</a>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <header class="about-hero">
+        <div class="hero-content">
+            <h1>Building Mosques</h1>
+            <p>Creating safe, welcoming spaces for prayer, study, and community.</p>
+        </div>
+    </header>
+
+    <div class="back-button-container">
+        <a href="project.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
+
+    <section class="project-detail-section">
+        <div class="project-detail-grid">
+            <div class="detail-card">
+                <h2>About this project</h2>
+                <p>We construct and refurbish mosques that double as education and community centers. Designs focus on ventilation, accessibility, and durable materials suited to local climates.</p>
+                <p>Projects include wudu areas, lighting, and audio systems to serve congregations of all sizes.</p>
+                <ul class="detail-list">
+                    <li>Construction <span>Foundations, roofing, flooring, and prayer halls.</span></li>
+                    <li>Facilities <span>Wudu areas, sanitation, and accessible entrances.</span></li>
+                    <li>Community spaces <span>Classrooms and multipurpose rooms for learning.</span></li>
+                </ul>
+                <div class="detail-buttons">
+                    <a href="#contact" class="btn-outline">Inquire about this project</a>
+                    <a href="#" class="btn-solid" onclick="openDonationModal('Building Mosques'); return false;">Donate to this project</a>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <h2>Impact snapshot</h2>
+                <p>Each mosque serves as a spiritual anchor and a hub for education and social support.</p>
+                <div class="detail-stats">
+                    <div class="detail-stat">8<span>Mosques built or renovated</span></div>
+                    <div class="detail-stat">1,500+<span>Regular worshippers served</span></div>
+                    <div class="detail-stat">12<span>Classrooms created for youth</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="completed-projects">
+        <h3>Projects completed in this category</h3>
+        <div class="completed-slider-wrapper">
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #1</div>
+                <div class="card-body">
+                    <h4>Community Mosque Build, Batticaloa</h4>
+                    <p>Constructed a ventilated prayer hall with wudu facilities and a study room.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #3</div>
+                <div class="card-body">
+                    <h4>Prayer Hall Upgrade, Ampara</h4>
+                    <p>Replaced flooring, improved lighting, and added fans for a packed village masjid.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #4</div>
+                <div class="card-body">
+                    <h4>Community Learning Wing, Kattankudy</h4>
+                    <p>Added two classrooms and sound system to support daily classes and lectures.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #5</div>
+                <div class="card-body">
+                    <h4>New Mosque Construction, Kalmunai</h4>
+                    <p>Built complete mosque with prayer hall, ablution area, and minaret.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #6</div>
+                <div class="card-body">
+                    <h4>Mosque Renovation Project, Trincomalee</h4>
+                    <p>Complete renovation including roof repair, painting, and electrical upgrades.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #7</div>
+                <div class="card-body">
+                    <h4>Sound System Installation, Akkaraipattu</h4>
+                    <p>Installed modern audio system for adhan and Friday sermons.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #8</div>
+                <div class="card-body">
+                    <h4>Women's Prayer Area, Valachchenai</h4>
+                    <p>Added dedicated prayer space for women with proper facilities.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #9</div>
+                <div class="card-body">
+                    <h4>Mosque Library Setup, Sammanthurai</h4>
+                    <p>Established library with Islamic books and study materials for community.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #10</div>
+                <div class="card-body">
+                    <h4>Minaret Construction, Pottuvil</h4>
+                    <p>Built beautiful minaret with proper height and architectural design.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #11</div>
+                <div class="card-body">
+                    <h4>Mosque Carpet Replacement, Addalaichenai</h4>
+                    <p>Installed new prayer carpets throughout the mosque for comfort and cleanliness.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #12</div>
+                <div class="card-body">
+                    <h4>Cooling System Installation, Sainthamaruthu</h4>
+                    <p>Added ceiling fans and ventilation system for comfortable prayer environment.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #13</div>
+                <div class="card-body">
+                    <h4>Mosque Extension Project, Eravur</h4>
+                    <p>Extended prayer hall to accommodate growing congregation during Friday prayers.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #14</div>
+                <div class="card-body">
+                    <h4>Wudu Area Upgrade, Oluvil</h4>
+                    <p>Renovated ablution facilities with modern fixtures and proper drainage.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #15</div>
+                <div class="card-body">
+                    <h4>Mosque Compound Wall, Muttur</h4>
+                    <p>Built boundary wall and gate for security and proper mosque premises.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Mosques #15</div>
+                <div class="card-body">
+                    <h4>Islamic School Building, Kattankudy</h4>
+                    <p>Constructed separate building for Quran and Islamic studies classes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>Ask about sponsoring a prayer hall, wudu area, or classroom.</p>
+        </div>
+        <div class="contact-container">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." rows="5"></textarea>
+                <button type="submit" class="btn-main">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Al-Noor Charity Organization - Sri Lanka. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Auto-scrolling slider for completed projects
+        const completedSlider = document.querySelector('.completed-slider-wrapper');
+        if (completedSlider) {
+            let scrollSpeed = 0.6;
+            let animationId;
+
+            const animate = () => {
+                completedSlider.scrollLeft += scrollSpeed;
+                if (completedSlider.scrollLeft >= (completedSlider.scrollWidth - completedSlider.clientWidth - 1)) {
+                    completedSlider.scrollLeft = 0;
+                }
+                animationId = requestAnimationFrame(animate);
+            };
+
+            animationId = requestAnimationFrame(animate);
+
+            completedSlider.addEventListener('mouseenter', () => cancelAnimationFrame(animationId));
+            completedSlider.addEventListener('mouseleave', () => animationId = requestAnimationFrame(animate));
+        }
+    </script>
+
+    <!-- ============================================
+         DONATION MODAL
+         ============================================ -->
+    <div id="donationModal" class="donation-modal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h2>Make a Donation</h2>
+                <button class="donation-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="donationForm" class="donation-form">
+                <div class="donation-form-group">
+                    <label for="donationCategory">Select Project Category *</label>
+                    <select id="donationCategory" name="category" required>
+                        <option value="">-- Select a project --</option>
+                    </select>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationEmail">Your Email *</label>
+                    <input type="email" id="donationEmail" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationAmount">Donation Amount *</label>
+                    <div class="currency-amount-group">
+                        <input type="number" id="donationAmount" name="amount" placeholder="0.00" min="0" step="0.01" required>
+                        <select id="donationCurrency" name="currency" required>
+                            <option value="USD">USD ($)</option>
+                            <option value="LKR">LKR (Rs)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="donation-submit-btn">Donate Now</button>
+                <p class="donation-form-note">* Required fields. We will contact you to complete the donation process.</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page Title -->
+    <title>Our Story | Al-Noor Charity Organization</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="about-page">
+
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav>
+        <div class="logo">
+            <img src="pics/al-noor-logo.png" alt="Al-Noor Logo" class="nav-logo-img">
+            
+            <div>
+                AL-NOOR <span>CHARITY ORGANIZATION</span>
+            </div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html">Our Projects</a></li>
+            <li><a href="about.html" style="color: var(--primary-blue);">About Us</a></li>
+            <li><a href="#" class="btn-donate" onclick="openDonationModal(); return false;">Donate Now</a></li>
+        </ul>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <a href="index.html" class="sidebar-link">Home</a>
+        <a href="project.html" class="sidebar-link">Our Projects</a>
+        <a href="about.html" class="sidebar-link">About Us</a>
+        <a href="#" class="sidebar-link btn-donate" onclick="openDonationModal(); return false;">Donate Now</a>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <header class="about-hero">
+        <div class="hero-content">
+            <h1>Our Journey</h1>
+            <p>From a small initiative to a nationwide symbol of hope in Sri Lanka.</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         STORY SECTION
+         ============================================ -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>Al-Noor Charity Organization was founded on the belief that every person in Sri Lanka deserves the basic foundations of a dignified life. Our journey began over a decade ago when a small group of volunteers identified a critical lack of clean water in rural villages.</p>
+                    <p>What started with a single water well project has now evolved into a multi-faceted organization. Today, we manage complex housing reconstructions, medical aid distribution, and educational support systems, ensuring that 100% of your contributions go directly toward making a tangible impact.</p>
+                </div>
+                <div class="story-image">
+                    <img src="pics/al-noor-org-logo.png" alt="Our Work in Action" class="rounded-img" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TEAM SECTION
+         ============================================ -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Leadership Team</h2>
+                <p>The hearts and minds driving our mission forward.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <div class="blank-img"><i class="fas fa-user"></i></div>
+                    <div class="card-text">
+                        <h3>John Doe</h3>
+                        <p><strong>Executive Director</strong></p>
+                        <p>Leading strategic vision and global partnerships.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <div class="blank-img"><i class="fas fa-user"></i></div>
+                    <div class="card-text">
+                        <h3>Jane Smith</h3>
+                        <p><strong>Project Coordinator</strong></p>
+                        <p>Overseeing housing and water projects on-site.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <div class="blank-img"><i class="fas fa-user"></i></div>
+                    <div class="card-text">
+                        <h3>Ahmed Perera</h3>
+                        <p><strong>Finance Manager</strong></p>
+                        <p>Ensuring transparency and donation accountability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MISSION & VISION SECTION
+         ============================================ -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-grid">
+                <!-- Mission Card -->
+                <div class="mission-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Our Mission</h3>
+                    <p>To implement high-impact social and development projects that provide immediate relief and long-term sustainability to impoverished communities across Sri Lanka.</p>
+                </div>
+                
+                <!-- Vision Card -->
+                <div class="mission-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Our Vision</h3>
+                    <p>To see a Sri Lanka where every individual has access to clean water, safe shelter, and the opportunity to thrive through quality education and healthcare.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DONATION MODAL
+         ============================================ -->
+    <div id="donationModal" class="donation-modal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h2>Make a Donation</h2>
+                <button class="donation-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="donationForm" class="donation-form">
+                <div class="donation-form-group">
+                    <label for="donationCategory">Select Project Category *</label>
+                    <select id="donationCategory" name="category" required>
+                        <option value="">-- Select a project --</option>
+                    </select>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationEmail">Your Email *</label>
+                    <input type="email" id="donationEmail" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationAmount">Donation Amount *</label>
+                    <div class="currency-amount-group">
+                        <input type="number" id="donationAmount" name="amount" placeholder="0.00" min="0" step="0.01" required>
+                        <select id="donationCurrency" name="currency" required>
+                            <option value="USD">USD ($)</option>
+                            <option value="LKR">LKR (Rs)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="donation-submit-btn">Donate Now</button>
+                <p class="donation-form-note">* Required fields. We will contact you to complete the donation process.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p>&copy; 2025 Al-Noor Charity Organization - Sri Lanka. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page Title -->
+    <title>Water Wells & Filters | Al-Noor Charity</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav>
+        <div class="logo">
+            <img src="pics/al-noor-logo.png" alt="Al-Noor Logo" class="nav-logo-img">
+            <div>AL-NOOR <span>CHARITY ORGANIZATION</span></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html" style="color: var(--primary-blue);">Our Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#" class="btn-donate" onclick="openDonationModal(); return false;">Donate Now</a></li>
+        </ul>
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <a href="index.html" class="sidebar-link">Home</a>
+        <a href="project.html" class="sidebar-link">Our Projects</a>
+        <a href="about.html" class="sidebar-link">About Us</a>
+        <a href="#" class="sidebar-link btn-donate" onclick="openDonationModal(); return false;">Donate Now</a>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <header class="about-hero">
+        <div class="hero-content">
+            <h1>Water Wells & Filters</h1>
+            <p>Delivering clean, reliable drinking water to rural families.</p>
+        </div>
+    </header>
+
+    <!-- ============================================
+         BACK TO PROJECTS BUTTON
+         ============================================
+         Fixed position button - always visible
+         ============================================ -->
+    <div class="back-button-container">
+        <a href="project.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
+
+    <!-- ============================================
+         PROJECT DETAIL SECTION
+         ============================================
+         Two-column grid: About project & Impact stats
+         ============================================ -->
+    <section class="project-detail-section">
+        <div class="project-detail-grid">
+            <!-- About Project Card -->
+            <div class="detail-card">
+                <h2>About this project</h2>
+                <p>Across Sri Lanka, many villages still rely on unsafe, shallow wells. We install deep tube wells and household filtration so families can access clean water every day.</p>
+                <p>Each build includes testing, community training, and simple maintenance guidance to keep water flowing for years.</p>
+                <ul class="detail-list">
+                    <li>Safe wells <span>Deep tube wells with sealed casings to prevent contamination.</span></li>
+                    <li>Filtration kits <span>Household filters for families living far from the main well.</span></li>
+                    <li>Local ownership <span>Community caretakers trained to maintain pumps and taps.</span></li>
+                </ul>
+                <div class="detail-buttons">
+                    <a href="#contact" class="btn-outline">Inquire about this project</a>
+                    <a href="#" class="btn-solid donate-btn" onclick="openDonationModal('Water Wells & Filters'); return false;">Donate to this project</a>
+                </div>
+            </div>
+
+            <!-- Impact Snapshot Card -->
+            <div class="detail-card">
+                <h2>Impact snapshot</h2>
+                <p>Your support brings dignity, health, and time back to families—especially children who used to fetch water before school.</p>
+                <div class="detail-stats">
+                    <div class="detail-stat">40+<span>Wells installed</span></div>
+                    <div class="detail-stat">1,200+<span>Families now served daily</span></div>
+                    <div class="detail-stat">6+<span>Districts reached so far</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COMPLETED PROJECTS SECTION
+         ============================================
+         Horizontal auto-scrolling slider with 15 projects
+         ============================================ -->
+    <section class="completed-projects">
+        <h3>Projects completed in this category</h3>
+        <div class="completed-slider-wrapper">
+            <div class="completed-card">
+                <div class="img-placeholder">Water #1</div>
+                <div class="card-body">
+                    <h4>Solar-Powered Well, Kattankudy</h4>
+                    <p>Deep tube well with solar pump and two community tap stands serving 60 families.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #2</div>
+                <div class="card-body">
+                    <h4>Household Filter Drive, Batticaloa</h4>
+                    <p>120 gravity filters distributed to households relying on canal water during drought.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #3</div>
+                <div class="card-body">
+                    <h4>Rainwater Harvest Tanks, Ampara</h4>
+                    <p>2,000L collection tanks installed near schools to provide clean water for students.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #4</div>
+                <div class="card-body">
+                    <h4>Community Well, Kalmunai</h4>
+                    <p>Deep bore well with hand pump serving 45 families in rural Kalmunai area.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #5</div>
+                <div class="card-body">
+                    <h4>Water Purification System, Trincomalee</h4>
+                    <p>Advanced filtration system installed at community center serving 200+ residents daily.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #6</div>
+                <div class="card-body">
+                    <h4>Village Well Project, Akkaraipattu</h4>
+                    <p>New well construction providing safe drinking water to 80 families in remote village.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #7</div>
+                <div class="card-body">
+                    <h4>School Water Project, Valachchenai</h4>
+                    <p>Water well and storage tanks installed at local school benefiting 300 students.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #8</div>
+                <div class="card-body">
+                    <h4>Filter Distribution, Sammanthurai</h4>
+                    <p>Household water filters provided to 150 families in coastal Sammanthurai region.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #9</div>
+                <div class="card-body">
+                    <h4>Deep Well Installation, Pottuvil</h4>
+                    <p>150-foot deep well with electric pump serving entire neighborhood of 100+ homes.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #10</div>
+                <div class="card-body">
+                    <h4>Community Water Point, Addalaichenai</h4>
+                    <p>Centralized water point with multiple taps serving 70 families in the area.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #11</div>
+                <div class="card-body">
+                    <h4>Well Rehabilitation, Sainthamaruthu</h4>
+                    <p>Restored and upgraded existing well with new pump system for better water access.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #12</div>
+                <div class="card-body">
+                    <h4>Water Tank Installation, Eravur</h4>
+                    <p>5,000L overhead water tank installed to ensure consistent water supply.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #13</div>
+                <div class="card-body">
+                    <h4>Rural Well Project, Oluvil</h4>
+                    <p>New well dug in underserved rural area providing water to 55 farming families.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #14</div>
+                <div class="card-body">
+                    <h4>Emergency Water Supply, Muttur</h4>
+                    <p>Rapid deployment of water filters and storage during drought emergency period.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Water #15</div>
+                <div class="card-body">
+                    <h4>Mosque Water Facility, Kattankudy</h4>
+                    <p>Water well and purification system installed at local mosque for community use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>Ask a question or pledge support for water projects.</p>
+        </div>
+        <div class="contact-container">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." rows="5"></textarea>
+                <button type="submit" class="btn-main">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p>&copy; 2025 Al-Noor Charity Organization - Sri Lanka. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT
+         ============================================
+         Auto-scrolling slider for completed projects
+         ============================================ -->
+    <script src="script.js"></script>
+    <script>
+        /* Auto-scrolling slider functionality */
+        const completedSlider = document.querySelector('.completed-slider-wrapper');
+        if (completedSlider) {
+            let scrollSpeed = 0.6;
+            let animationId;
+
+            const animate = () => {
+                completedSlider.scrollLeft += scrollSpeed;
+                // Reset to beginning when reaching the end
+                if (completedSlider.scrollLeft >= (completedSlider.scrollWidth - completedSlider.clientWidth - 1)) {
+                    completedSlider.scrollLeft = 0;
+                }
+                animationId = requestAnimationFrame(animate);
+            };
+
+            // Start auto-scrolling
+            animationId = requestAnimationFrame(animate);
+
+            // Pause on hover, resume on mouse leave
+            completedSlider.addEventListener('mouseenter', () => cancelAnimationFrame(animationId));
+            completedSlider.addEventListener('mouseleave', () => animationId = requestAnimationFrame(animate));
+        }
+    </script>
+
+    <!-- ============================================
+         DONATION MODAL
+         ============================================ -->
+    <div id="donationModal" class="donation-modal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h2>Make a Donation</h2>
+                <button class="donation-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="donationForm" class="donation-form">
+                <div class="donation-form-group">
+                    <label for="donationCategory">Select Project Category *</label>
+                    <select id="donationCategory" name="category" required>
+                        <option value="">-- Select a project --</option>
+                    </select>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationEmail">Your Email *</label>
+                    <input type="email" id="donationEmail" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationAmount">Donation Amount *</label>
+                    <div class="currency-amount-group">
+                        <input type="number" id="donationAmount" name="amount" placeholder="0.00" min="0" step="0.01" required>
+                        <select id="donationCurrency" name="currency" required>
+                            <option value="USD">USD ($)</option>
+                            <option value="LKR">LKR (Rs)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="donation-submit-btn">Donate Now</button>
+                <p class="donation-form-note">* Required fields. We will contact you to complete the donation process.</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+

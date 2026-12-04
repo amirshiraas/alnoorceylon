@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cow Donations & Sacrifices | Al-Noor Charity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="pics/al-noor-logo.png" alt="Al-Noor Logo" class="nav-logo-img">
+            <div>AL-NOOR <span>CHARITY ORGANIZATION</span></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html" style="color: var(--primary-blue);">Our Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#" class="btn-donate" onclick="openDonationModal(); return false;">Donate Now</a></li>
+        </ul>
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <a href="index.html" class="sidebar-link">Home</a>
+        <a href="project.html" class="sidebar-link">Our Projects</a>
+        <a href="about.html" class="sidebar-link">About Us</a>
+        <a href="#" class="sidebar-link btn-donate" onclick="openDonationModal(); return false;">Donate Now</a>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <header class="about-hero">
+        <div class="hero-content">
+            <h1>Cow Donations & Sacrifices</h1>
+            <p>Providing livestock for livelihoods and fulfilling Qurbani with dignity.</p>
+        </div>
+    </header>
+
+    <div class="back-button-container">
+        <a href="project.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
+
+    <section class="project-detail-section">
+        <div class="project-detail-grid">
+            <div class="detail-card">
+                <h2>About this project</h2>
+                <p>Families receive healthy cows for milk production and breeding, creating a sustainable income stream. We also manage Qurbani sacrifices with careful distribution to those most in need.</p>
+                <p>Training on animal care, veterinary support, and feed planning ensures families can succeed long term.</p>
+                <ul class="detail-list">
+                    <li>Livelihood cows <span>Dairy cows distributed with starter feed and vet checks.</span></li>
+                    <li>Qurbani support <span>Transparent sacrifice management and meat distribution.</span></li>
+                    <li>Farmer mentoring <span>Guidance on fodder, hygiene, and calf care.</span></li>
+                </ul>
+                <div class="detail-buttons">
+                    <a href="#contact" class="btn-outline">Inquire about this project</a>
+                    <a href="#" class="btn-solid" onclick="openDonationModal('Cow Donations & Sacrifices'); return false;">Donate to this project</a>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <h2>Impact snapshot</h2>
+                <p>Milk, nutrition, and income from a single cow can transform a family's monthly budget.</p>
+                <div class="detail-stats">
+                    <div class="detail-stat">55+<span>Cows donated</span></div>
+                    <div class="detail-stat">30+<span>Families earning from milk sales</span></div>
+                    <div class="detail-stat">500+<span>Qurbani meat parcels delivered</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="completed-projects">
+        <h3>Projects completed in this category</h3>
+        <div class="completed-slider-wrapper">
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #1</div>
+                <div class="card-body">
+                    <h4>Dairy Start-Up, Batticaloa</h4>
+                    <p>Provided three milking cows plus vet visits for widowed mothers managing household income.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #2</div>
+                <div class="card-body">
+                    <h4>Pasture Support Initiative, Ampara</h4>
+                    <p>Cleared and seeded community pasture to ensure reliable fodder for donated cattle.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #3</div>
+                <div class="card-body">
+                    <h4>Qurbani Distribution Drive, Kattankudy</h4>
+                    <p>Organized sacrifice, portioning, and delivery of meat packs to 180 vulnerable households.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #4</div>
+                <div class="card-body">
+                    <h4>Cow Donation Program, Kalmunai</h4>
+                    <p>Donated 5 milking cows to families in need, providing sustainable income source.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #5</div>
+                <div class="card-body">
+                    <h4>Eid Qurbani Project, Trincomalee</h4>
+                    <p>Managed Qurbani sacrifices for 12 cows, distributing meat to 240 families.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #6</div>
+                <div class="card-body">
+                    <h4>Livestock Training, Akkaraipattu</h4>
+                    <p>Conducted workshops on cattle care, milking techniques, and dairy product processing.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #7</div>
+                <div class="card-body">
+                    <h4>Veterinary Care Program, Valachchenai</h4>
+                    <p>Regular vet visits and vaccinations for all donated cattle to ensure their health.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #8</div>
+                <div class="card-body">
+                    <h4>Cattle Feed Support, Sammanthurai</h4>
+                    <p>Provided feed supplements during dry season to maintain cattle health and milk production.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #9</div>
+                <div class="card-body">
+                    <h4>Dairy Cooperative Setup, Pottuvil</h4>
+                    <p>Established cooperative for milk collection and sales, increasing farmers' income.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #10</div>
+                <div class="card-body">
+                    <h4>Qurbani Meat Distribution, Addalaichenai</h4>
+                    <p>Efficient distribution system ensuring meat reaches most vulnerable families in area.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #11</div>
+                <div class="card-body">
+                    <h4>Cow Shelter Construction, Sainthamaruthu</h4>
+                    <p>Built proper shelters to protect cattle from weather and ensure their wellbeing.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #12</div>
+                <div class="card-body">
+                    <h4>Breeding Program, Eravur</h4>
+                    <p>Introduced quality breeding bulls to improve local cattle stock and milk yield.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #13</div>
+                <div class="card-body">
+                    <h4>Milk Collection Center, Oluvil</h4>
+                    <p>Established collection point with cooling facilities for better milk preservation.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #14</div>
+                <div class="card-body">
+                    <h4>Emergency Feed Supply, Muttur</h4>
+                    <p>Rapid response feed distribution during flood emergency to save cattle lives.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Cows #15</div>
+                <div class="card-body">
+                    <h4>Qurbani Organization, Kattankudy</h4>
+                    <p>Coordinated large-scale Qurbani with proper facilities and hygienic meat processing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>Discuss sponsoring a cow or arranging Qurbani through Al-Noor.</p>
+        </div>
+        <div class="contact-container">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." rows="5"></textarea>
+                <button type="submit" class="btn-main">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Al-Noor Charity Organization - Sri Lanka. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Auto-scrolling slider for completed projects
+        const completedSlider = document.querySelector('.completed-slider-wrapper');
+        if (completedSlider) {
+            let scrollSpeed = 0.6;
+            let animationId;
+
+            const animate = () => {
+                completedSlider.scrollLeft += scrollSpeed;
+                if (completedSlider.scrollLeft >= (completedSlider.scrollWidth - completedSlider.clientWidth - 1)) {
+                    completedSlider.scrollLeft = 0;
+                }
+                animationId = requestAnimationFrame(animate);
+            };
+
+            animationId = requestAnimationFrame(animate);
+
+            completedSlider.addEventListener('mouseenter', () => cancelAnimationFrame(animationId));
+            completedSlider.addEventListener('mouseleave', () => animationId = requestAnimationFrame(animate));
+        }
+    </script>
+
+    <!-- ============================================
+         DONATION MODAL
+         ============================================ -->
+    <div id="donationModal" class="donation-modal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h2>Make a Donation</h2>
+                <button class="donation-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="donationForm" class="donation-form">
+                <div class="donation-form-group">
+                    <label for="donationCategory">Select Project Category *</label>
+                    <select id="donationCategory" name="category" required>
+                        <option value="">-- Select a project --</option>
+                    </select>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationEmail">Your Email *</label>
+                    <input type="email" id="donationEmail" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationAmount">Donation Amount *</label>
+                    <div class="currency-amount-group">
+                        <input type="number" id="donationAmount" name="amount" placeholder="0.00" min="0" step="0.01" required>
+                        <select id="donationCurrency" name="currency" required>
+                            <option value="USD">USD ($)</option>
+                            <option value="LKR">LKR (Rs)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="donation-submit-btn">Donate Now</button>
+                <p class="donation-form-note">* Required fields. We will contact you to complete the donation process.</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+

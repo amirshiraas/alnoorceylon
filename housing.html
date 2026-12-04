@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housing & Reconditioning | Al-Noor Charity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="pics/al-noor-logo.png" alt="Al-Noor Logo" class="nav-logo-img">
+            <div>AL-NOOR <span>CHARITY ORGANIZATION</span></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="project.html" style="color: var(--primary-blue);">Our Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#" class="btn-donate" onclick="openDonationModal(); return false;">Donate Now</a></li>
+        </ul>
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <a href="index.html" class="sidebar-link">Home</a>
+        <a href="project.html" class="sidebar-link">Our Projects</a>
+        <a href="about.html" class="sidebar-link">About Us</a>
+        <a href="#" class="sidebar-link btn-donate" onclick="openDonationModal(); return false;">Donate Now</a>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <header class="about-hero">
+        <div class="hero-content">
+            <h1>Housing & Reconditioning</h1>
+            <p>Safe, dignified homes for families living in unsafe conditions.</p>
+        </div>
+    </header>
+
+    <div class="back-button-container">
+        <a href="project.html" class="back-button">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
+
+    <section class="project-detail-section">
+        <div class="project-detail-grid">
+            <div class="detail-card">
+                <h2>About this project</h2>
+                <p>Many widows and low-income families live in unstable shelters. We rebuild roofs, add doors and windows, and construct new homes when repairs are not enough.</p>
+                <p>Each intervention is tailored to the family, prioritizing safety, ventilation, and durability.</p>
+                <ul class="detail-list">
+                    <li>Rebuild & repair <span>Roofing, flooring, doors, and sanitation upgrades.</span></li>
+                    <li>New homes <span>Simple, durable houses with proper ventilation and lighting.</span></li>
+                    <li>Local labor <span>Skilled workers hired from the community to create income.</span></li>
+                </ul>
+                <div class="detail-buttons">
+                    <a href="#contact" class="btn-outline">Inquire about this project</a>
+                    <a href="#" class="btn-solid" onclick="openDonationModal('Housing & Reconditioning'); return false;">Donate to this project</a>
+                </div>
+            </div>
+
+            <div class="detail-card">
+                <h2>Impact snapshot</h2>
+                <p>Your support keeps families dry, safe, and healthy while restoring dignity.</p>
+                <div class="detail-stats">
+                    <div class="detail-stat">75+<span>Homes repaired</span></div>
+                    <div class="detail-stat">220+<span>Family members sheltered</span></div>
+                    <div class="detail-stat">12<span>Rapid-response roof rebuilds this year</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="completed-projects">
+        <h3>Projects completed in this category</h3>
+        <div class="completed-slider-wrapper">
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #1</div>
+                <div class="card-body">
+                    <h4>Two-Bedroom Build, Kurunegala</h4>
+                    <p>Constructed a secure brick home with proper roofing for a widow-led family of five.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #2</div>
+                <div class="card-body">
+                    <h4>Emergency Roof Reconditioning, Batticaloa</h4>
+                    <p>Replaced leaking tin roofs and added ceiling boards to prevent heat buildup.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #3</div>
+                <div class="card-body">
+                    <h4>Home Restoration, Ampara</h4>
+                    <p>Stabilized cracked walls, added secure doors, and upgraded sanitation facilities.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #4</div>
+                <div class="card-body">
+                    <h4>New Home Construction, Kattankudy</h4>
+                    <p>Complete house build for displaced family with three bedrooms and modern facilities.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #5</div>
+                <div class="card-body">
+                    <h4>Foundation Repair, Kalmunai</h4>
+                    <p>Strengthened foundation and rebuilt damaged walls for flood-affected home.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #6</div>
+                <div class="card-body">
+                    <h4>Roof Replacement Project, Trincomalee</h4>
+                    <p>Installed durable roofing materials for 12 homes in coastal village.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #7</div>
+                <div class="card-body">
+                    <h4>House Renovation, Akkaraipattu</h4>
+                    <p>Complete renovation including electrical work, plumbing, and painting.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #8</div>
+                <div class="card-body">
+                    <h4>Emergency Shelter Build, Valachchenai</h4>
+                    <p>Rapid construction of temporary shelter for family affected by natural disaster.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #9</div>
+                <div class="card-body">
+                    <h4>Window & Door Installation, Sammanthurai</h4>
+                    <p>Replaced broken windows and doors with secure, weather-resistant materials.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #10</div>
+                <div class="card-body">
+                    <h4>Kitchen Upgrade Project, Pottuvil</h4>
+                    <p>Modernized kitchen facilities with proper ventilation and storage solutions.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #11</div>
+                <div class="card-body">
+                    <h4>Bathroom Renovation, Addalaichenai</h4>
+                    <p>Installed proper sanitation facilities with running water and drainage.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #12</div>
+                <div class="card-body">
+                    <h4>Wall Repair & Painting, Sainthamaruthu</h4>
+                    <p>Repaired damaged walls and applied weatherproof paint to protect structure.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #13</div>
+                <div class="card-body">
+                    <h4>Flooring Upgrade, Eravur</h4>
+                    <p>Replaced damaged floors with concrete flooring in 8 family homes.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #14</div>
+                <div class="card-body">
+                    <h4>Complete Home Rebuild, Oluvil</h4>
+                    <p>Rebuilt entire home from foundation to roof for elderly couple.</p>
+                </div>
+            </div>
+            <div class="completed-card">
+                <div class="img-placeholder">Housing #15</div>
+                <div class="card-body">
+                    <h4>Housing Support, Muttur</h4>
+                    <p>Provided building materials and construction support for self-build project.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>Ask how you can help rebuild or sponsor a family home.</p>
+        </div>
+        <div class="contact-container">
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." rows="5"></textarea>
+                <button type="submit" class="btn-main">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Al-Noor Charity Organization - Sri Lanka. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Auto-scrolling slider for completed projects
+        const completedSlider = document.querySelector('.completed-slider-wrapper');
+        if (completedSlider) {
+            let scrollSpeed = 0.6;
+            let animationId;
+
+            const animate = () => {
+                completedSlider.scrollLeft += scrollSpeed;
+                if (completedSlider.scrollLeft >= (completedSlider.scrollWidth - completedSlider.clientWidth - 1)) {
+                    completedSlider.scrollLeft = 0;
+                }
+                animationId = requestAnimationFrame(animate);
+            };
+
+            animationId = requestAnimationFrame(animate);
+
+            completedSlider.addEventListener('mouseenter', () => cancelAnimationFrame(animationId));
+            completedSlider.addEventListener('mouseleave', () => animationId = requestAnimationFrame(animate));
+        }
+    </script>
+
+    <!-- ============================================
+         DONATION MODAL
+         ============================================ -->
+    <div id="donationModal" class="donation-modal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h2>Make a Donation</h2>
+                <button class="donation-modal-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="donationForm" class="donation-form">
+                <div class="donation-form-group">
+                    <label for="donationCategory">Select Project Category *</label>
+                    <select id="donationCategory" name="category" required>
+                        <option value="">-- Select a project --</option>
+                    </select>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationEmail">Your Email *</label>
+                    <input type="email" id="donationEmail" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="donation-form-group">
+                    <label for="donationAmount">Donation Amount *</label>
+                    <div class="currency-amount-group">
+                        <input type="number" id="donationAmount" name="amount" placeholder="0.00" min="0" step="0.01" required>
+                        <select id="donationCurrency" name="currency" required>
+                            <option value="USD">USD ($)</option>
+                            <option value="LKR">LKR (Rs)</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="donation-submit-btn">Donate Now</button>
+                <p class="donation-form-note">* Required fields. We will contact you to complete the donation process.</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
