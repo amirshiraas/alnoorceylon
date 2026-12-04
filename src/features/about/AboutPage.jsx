@@ -36,6 +36,10 @@ export default function AboutPage() {
                 <p>
                   <strong>Founder</strong>
                 </p>
+                <a href="tel:+94777900003" className="team-phone">
+                  <i className="fas fa-phone" aria-hidden="true" />
+                  +94 77 790 0003
+                </a>
               </div>
             </article>
             <article className="team-card">
@@ -50,6 +54,10 @@ export default function AboutPage() {
                 <p>
                   <strong>Secretary</strong>
                 </p>
+                <a href="tel:+94777377754" className="team-phone">
+                  <i className="fas fa-phone" aria-hidden="true" />
+                  +94 77 737 7754
+                </a>
               </div>
             </article>
           </div>
