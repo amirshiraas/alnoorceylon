@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 export default function SiteHeader({ activePage, contactHref }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const links = [
-    { href: "index.html", title: "Home", page: "home" },
+    { href: "/home", title: "Home", page: "home" },
     { href: "project.html", title: "Our Projects", page: "project" },
     { href: "about.html", title: "About Us", page: "about" },
   ];

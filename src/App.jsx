@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { categories } from "./features/projects/projectData.js";
 import HomePage from "./features/home/HomePage.jsx";
 import AboutPage from "./features/about/AboutPage.jsx";
@@ -20,6 +20,14 @@ export default function App() {
     setDonationOpen(true);
   }, []);
   const closeDonation = useCallback(() => setDonationOpen(false), []);
+
+  useEffect(() => {
+    if (window.location.hash !== "#contact") return;
+
+    window.requestAnimationFrame(() => {
+      document.getElementById("contact")?.scrollIntoView({ block: "start" });
+    });
+  }, [route]);
 
   let page;
   let activePage;
@@ -48,7 +56,7 @@ export default function App() {
   }
 
   const contactHref =
-    activePage === "home" || category ? "#contact" : "index.html#contact";
+    activePage === "home" || category ? "#contact" : "/home#contact";
 
   return (
     <>

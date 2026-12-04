@@ -384,6 +384,10 @@ nav {
     padding: 80px 10%; 
 }
 
+.contact {
+    scroll-margin-top: calc(var(--header-offset) + 12px);
+}
+
 .projects {
     padding-left: 4%;
     padding-right: 4%;

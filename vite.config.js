@@ -6,6 +6,7 @@ import react from "@vitejs/plugin-react";
 const root = fileURLToPath(new URL(".", import.meta.url));
 const pages = [
   "index.html",
+  "home.html",
   "about.html",
   "project.html",
   "water-well.html",
