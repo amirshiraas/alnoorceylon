@@ -24,7 +24,11 @@ export default function SiteHeader({ activePage, contactHref }) {
   return (
     <>
       <nav>
-        <div className="logo">
+        <a
+          href="/home"
+          className="logo"
+          aria-label="Al-Noor Charity Organization home"
+        >
           <img
             src="/pics/al-noor-logo.png"
             alt="Al-Noor Logo"
@@ -33,7 +37,7 @@ export default function SiteHeader({ activePage, contactHref }) {
           <div>
             AL-NOOR <span>CHARITY ORGANIZATION</span>
           </div>
-        </div>
+        </a>
 
         <ul className="nav-links" id="navLinks">
           {links.map((link) => (
