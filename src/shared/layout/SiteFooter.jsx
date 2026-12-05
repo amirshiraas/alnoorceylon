@@ -1,3 +1,5 @@
+import { socialLinks } from "../socialLinks.js";
+
 export default function SiteFooter() {
   return (
     <footer>
@@ -12,20 +14,16 @@ export default function SiteFooter() {
         <a href="tel:+94777900003">+94 77 790 0003</a>
       </div>
       <div className="footer-social-links">
-        <a
-          href="https://www.instagram.com/alnoorcharity.lk/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i className="fab fa-instagram" aria-hidden="true" /> Instagram
-        </a>
-        <a
-          href="https://www.facebook.com/profile.php?id=61591173874755&mibextid=wwXIfr"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i className="fab fa-facebook" aria-hidden="true" /> Facebook
-        </a>
+        {socialLinks.map((link) => (
+          <a
+            href={link.href}
+            key={link.name}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i className={link.icon} aria-hidden="true" /> {link.name}
+          </a>
+        ))}
       </div>
       <p>
         &copy; {new Date().getFullYear()} Al-Noor Charity Organization - Sri

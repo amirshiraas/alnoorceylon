@@ -1,3 +1,5 @@
+import { socialLinks } from "../../shared/socialLinks.js";
+
 export default function ContactSection({
   message = "Contact us to learn more about how you can help.",
   showSocialLinks = false,
@@ -40,21 +42,18 @@ export default function ContactSection({
           {showSocialLinks && (
             <li className="contact-inline-row">
               <i className="fas fa-share-alt" aria-hidden="true" />
-              <span className="contact-inline-links">
-                <a
-                  href="https://www.instagram.com/alnoorcharity.lk/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Instagram
-                </a>
-                <a
-                  href="https://www.facebook.com/profile.php?id=61591173874755&mibextid=wwXIfr"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Facebook
-                </a>
+              <span className="contact-inline-links contact-social-links">
+                {socialLinks.map((link) => (
+                  <a
+                    href={link.href}
+                    key={link.name}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i className={link.icon} aria-hidden="true" />
+                    {link.name}
+                  </a>
+                ))}
               </span>
             </li>
           )}
