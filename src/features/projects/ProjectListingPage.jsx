@@ -52,7 +52,7 @@ function CategoryImpact({ categoryKey, categoryTitle }) {
               aria-hidden={duplicate || undefined}
             >
               <strong>
-                <CountUp value={item.count} />
+                {duplicate ? item.count : <CountUp value={item.count} />}
               </strong>
               <span>{item.label}</span>
             </li>

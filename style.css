@@ -2039,3 +2039,13 @@ footer {
 .team-phone i {
     font-size: 0.85rem;
 }
+
+/* Auto-looping rows (see useAutoScroll): items are moved with `translate`,
+   so native scrolling is switched off and vertical page swipes still work. */
+.is-auto-looping {
+    overflow-x: hidden;
+    touch-action: pan-y;
+}
+.is-auto-looping > * {
+    will-change: translate;
+}
