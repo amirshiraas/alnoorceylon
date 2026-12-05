@@ -45,12 +45,12 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/feeros.png"
-                alt="Mr. Feeros Farook, Secretary of Al-Noor Charity Organization"
+                alt="Mr. Feroze Farook, Secretary of Al-Noor Charity Organization"
                 loading="lazy"
                 decoding="async"
               />
               <div className="card-text">
-                <h3>Mr. Feeros Farook</h3>
+                <h3>Mr. Feroze Farook</h3>
                 <p>
                   <strong>Secretary</strong>
                 </p>
