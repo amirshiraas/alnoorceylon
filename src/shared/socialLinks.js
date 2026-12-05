@@ -5,11 +5,6 @@ export const socialLinks = [
     icon: "fab fa-youtube",
   },
   {
-    name: "Al Noor Charity Website",
-    href: "https://alnoorceylon.org",
-    icon: "fas fa-globe",
-  },
-  {
     name: "Instagram",
     href: "https://www.instagram.com/alnoorcharity.lk/",
     icon: "fab fa-instagram",
