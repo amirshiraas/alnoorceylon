@@ -7,9 +7,9 @@ function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
 }
 
-function ProjectItem({ project }) {
+function ProjectItem({ project, duplicate = false }) {
   return (
-    <article className="project-item">
+    <article className="project-item" aria-hidden={duplicate || undefined}>
       <img
         src={assetPath(project.image.src)}
         alt={project.image.alt}
@@ -28,7 +28,8 @@ function ProjectItem({ project }) {
 }
 
 function CategoryImpact({ categoryKey, categoryTitle }) {
-  const listRef = useAutoScroll();
+  const [listRef, loop] = useAutoScroll();
+  const copies = loop ? [false, true] : [false];
   const metrics = impactReport.groups
     .flatMap((group) => group.items)
     .filter((item) => item.projectKey === categoryKey);
@@ -44,21 +45,27 @@ function CategoryImpact({ categoryKey, categoryTitle }) {
     >
       <h3>Reported Results</h3>
       <ul className="category-impact-list" ref={listRef}>
-        {metrics.map((item) => (
-          <li key={item.label}>
-            <strong>
-              <CountUp value={item.count} />
-            </strong>
-            <span>{item.label}</span>
-          </li>
-        ))}
+        {copies.map((duplicate) =>
+          metrics.map((item) => (
+            <li
+              key={`${duplicate ? "copy" : "main"}-${item.label}`}
+              aria-hidden={duplicate || undefined}
+            >
+              <strong>
+                <CountUp value={item.count} />
+              </strong>
+              <span>{item.label}</span>
+            </li>
+          )),
+        )}
       </ul>
     </aside>
   );
 }
 
 function CategoryRow({ category }) {
-  const sliderRef = useAutoScroll();
+  const [sliderRef, loop] = useAutoScroll();
+  const copies = loop ? [false, true] : [false];
 
   return (
     <section className="category-row" id={category.key}>
@@ -69,12 +76,15 @@ function CategoryRow({ category }) {
         </a>
       </div>
       <div className="slider-wrapper" ref={sliderRef}>
-        {category.projects.map((project, index) => (
-          <ProjectItem
-            project={project}
-            key={`${category.key}-${project.title}-${index}`}
-          />
-        ))}
+        {copies.map((duplicate) =>
+          category.projects.map((project, index) => (
+            <ProjectItem
+              project={project}
+              duplicate={duplicate}
+              key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
+            />
+          )),
+        )}
       </div>
       <CategoryImpact
         categoryKey={category.key}
