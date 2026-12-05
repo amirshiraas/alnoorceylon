@@ -1,13 +1,15 @@
 import ContactSection from "../contact/ContactSection.jsx";
 import useAutoScroll from "../../shared/hooks/useAutoScroll.js";
+import { impactReport } from "../impact/impactReport.js";
+import CountUp from "../impact/CountUp.jsx";
 
 function assetPath(path) {
   return `/${path.replace(/^\/+/, "")}`;
 }
 
-function CompletedProjectCard({ project }) {
+function CompletedProjectCard({ project, duplicate = false }) {
   return (
-    <article className="completed-card">
+    <article className="completed-card" aria-hidden={duplicate || undefined}>
       <img
         src={assetPath(project.image.src)}
         alt={project.image.alt}
@@ -26,7 +28,11 @@ function CompletedProjectCard({ project }) {
 }
 
 export default function ProjectCategoryPage({ category, onOpenDonation }) {
-  const sliderRef = useAutoScroll();
+  const [sliderRef, loop] = useAutoScroll();
+  const copies = loop ? [false, true] : [false];
+  const metrics = impactReport.groups
+    .flatMap((group) => group.items)
+    .filter((item) => item.projectKey === category.key);
   const heroStyle = {
     backgroundImage: `linear-gradient(rgba(10,40,70,0.65), rgba(10,40,70,0.65)), url('/${category.hero.image.replace(/^\/+/, "")}')`,
   };
@@ -82,10 +88,12 @@ export default function ProjectCategoryPage({ category, onOpenDonation }) {
             <h2>Impact snapshot</h2>
             <p>{category.snapshot.description}</p>
             <div className="detail-stats">
-              {category.snapshot.stats.map((stat) => (
-                <div className="detail-stat" key={`${stat.value}-${stat.label}`}>
-                  {stat.value}
-                  <span>{stat.label}</span>
+              {metrics.map((item) => (
+                <div className="detail-stat" key={item.label}>
+                  <strong className="detail-stat-value">
+                    <CountUp value={item.count} />
+                  </strong>
+                  <span>{item.label}</span>
                 </div>
               ))}
             </div>
@@ -99,12 +107,15 @@ export default function ProjectCategoryPage({ category, onOpenDonation }) {
           Real projects from our field archive. Hover to pause.
         </p>
         <div className="completed-slider-wrapper" ref={sliderRef}>
-          {category.completedProjects.map((project, index) => (
-            <CompletedProjectCard
-              project={project}
-              key={`${category.key}-${project.title}-${index}`}
-            />
-          ))}
+          {copies.map((duplicate) =>
+            category.completedProjects.map((project, index) => (
+              <CompletedProjectCard
+                project={project}
+                duplicate={duplicate}
+                key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
+              />
+            )),
+          )}
         </div>
       </section>
 

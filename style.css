@@ -1070,7 +1070,14 @@ footer {
     font-weight: 700;
 }
 
-.detail-stat span {
+.detail-stat-value {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.detail-stat > span {
     display: block;
     color: #4a5568;
     font-weight: 400;
