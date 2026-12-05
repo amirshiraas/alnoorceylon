@@ -34,7 +34,7 @@ export default function AboutPage() {
               <div className="card-text">
                 <h3>{founder.name}</h3>
                 <p>
-                  <strong>Founder</strong>
+                  <strong>Founder &amp; Chairman</strong>
                 </p>
                 <a href="tel:+94777900003" className="team-phone">
                   <i className="fas fa-phone" aria-hidden="true" />
@@ -45,14 +45,14 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/feeros.png"
-                alt="Mr. Feroze Farook, Secretary of Al-Noor Charity Organization"
+                alt="Mr. Feroze Farook, Director of Operations of Al-Noor Charity Organization"
                 loading="lazy"
                 decoding="async"
               />
               <div className="card-text">
                 <h3>Mr. Feroze Farook</h3>
                 <p>
-                  <strong>Secretary</strong>
+                  <strong>Director of Operations</strong>
                 </p>
                 <a href="tel:+94777377754" className="team-phone">
                   <i className="fas fa-phone" aria-hidden="true" />
