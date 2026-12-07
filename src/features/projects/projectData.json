@@ -1485,6 +1485,16 @@
         "icon": "fas fa-eye",
         "title": "Transparency and trust"
       }
-    ]
+    ],
+    "chairmanMessage": {
+      "heading": "A Word from the Chairman",
+      "paragraphs": [
+        "I dream of a Sri Lanka where every person has the essential needs for living: clean water to drink, a safe roof over their head, food on the table, care when they are sick and the chance for their children to learn. These are not luxuries. They are the foundation of a dignified life, and too many families in our country still live without them.",
+        "Al-Noor was founded to help close that gap. Village by village, we dig wells, build and repair homes, care for orphans, support small livelihoods and stand beside families in their hardest moments. Every project is planned and supervised by our own team on the ground, and every donor can see what their gift has achieved.",
+        "None of this would be possible without the generosity of our donors and the trust of our partner charities in Kuwait. To everyone who has given, prayed and worked alongside us: thank you. Together, by the will of Allah, we will keep helping Sri Lanka grow, until no family is left without the basics it needs to thrive."
+      ],
+      "name": "Dr. Rifky Ramzan",
+      "role": "Founder & Chairman of the Board"
+    }
   }
 }

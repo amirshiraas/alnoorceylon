@@ -86,6 +86,24 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="chairman-section">
+        <div className="container">
+          <figure className="chairman-message">
+            <i className="fas fa-quote-left" aria-hidden="true" />
+            <h2>{aboutContent.chairmanMessage.heading}</h2>
+            <blockquote>
+              {aboutContent.chairmanMessage.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </blockquote>
+            <figcaption>
+              <strong>{aboutContent.chairmanMessage.name}</strong>
+              <span>{aboutContent.chairmanMessage.role}</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section className="mission-section">
         <div className="container">
           <div className="mission-grid">

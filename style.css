@@ -2093,3 +2093,55 @@ footer {
     .values-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .value-item { padding: 20px 12px; font-size: 0.95rem; }
 }
+
+/* About page: Chairman's message */
+.chairman-section {
+    padding: 70px 10%;
+}
+.chairman-message {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 50px;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--primary-blue);
+}
+.chairman-message > i {
+    font-size: 2.2rem;
+    color: var(--primary-blue);
+    opacity: 0.5;
+}
+.chairman-message h2 {
+    color: var(--dark-blue);
+    font-size: 2rem;
+    margin: 10px 0 20px;
+}
+.chairman-message blockquote {
+    margin: 0;
+}
+.chairman-message blockquote p {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0 0 16px;
+}
+.chairman-message figcaption {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.chairman-message figcaption strong {
+    color: var(--dark-blue);
+    font-size: 1.1rem;
+}
+.chairman-message figcaption span {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+@media (max-width: 768px) {
+    .chairman-section { padding: 40px 5%; }
+    .chairman-message { padding: 28px 22px; }
+    .chairman-message h2 { font-size: 1.6rem; }
+}
