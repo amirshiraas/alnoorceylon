@@ -2145,3 +2145,15 @@ footer {
     .chairman-message { padding: 28px 22px; }
     .chairman-message h2 { font-size: 1.6rem; }
 }
+
+/* About page: logo beside Our Story */
+.story-logo {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 0 auto;
+}
+@media (max-width: 768px) {
+    .story-logo { max-width: 240px; }
+}

@@ -77,7 +77,7 @@ export default function AboutPage() {
               <img
                 src={assetPath(aboutContent.storyImage.src)}
                 alt={aboutContent.storyImage.alt}
-                className="rounded-img"
+                className="story-logo"
                 loading="lazy"
                 decoding="async"
               />
