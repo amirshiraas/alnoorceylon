@@ -60,6 +60,25 @@ export default function AboutPage() {
                 </a>
               </div>
             </article>
+            <article className="team-card">
+              <img
+                src="/pics/amer.jpg"
+                alt="Mr. Amer, Board Member of Al-Noor Charity Organization"
+                className="member-team-image"
+                loading="lazy"
+                decoding="async"
+              />
+              <div className="card-text">
+                <h3>Mr. Amer</h3>
+                <p>
+                  <strong>Board Member</strong>
+                </p>
+                <a href="tel:+94715534755" className="team-phone">
+                  <i className="fas fa-phone" aria-hidden="true" />
+                  +94 71 553 4755
+                </a>
+              </div>
+            </article>
           </div>
         </div>
       </section>

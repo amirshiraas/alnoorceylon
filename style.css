@@ -590,8 +590,12 @@ nav {
 }
 
 .team-section .team-grid {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 360px));
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+}
+.team-section .team-card {
+    flex: 0 1 360px;
 }
 
 .team-card img.founder-team-image {
@@ -2156,4 +2160,8 @@ footer {
 }
 @media (max-width: 768px) {
     .story-logo { max-width: 240px; }
+}
+
+.team-card img.member-team-image {
+    object-position: center 25%;
 }
