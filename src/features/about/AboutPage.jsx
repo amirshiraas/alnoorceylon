@@ -34,7 +34,7 @@ export default function AboutPage() {
               <div className="card-text">
                 <h3>{founder.name}</h3>
                 <p>
-                  <strong>Founder &amp; Chairman</strong>
+                  <strong>Founder &amp; Chairman of the Board</strong>
                 </p>
                 <a href="tel:+94777900003" className="team-phone">
                   <i className="fas fa-phone" aria-hidden="true" />
@@ -45,14 +45,14 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/feeros.png"
-                alt="Mr. Feroze Farook, Director of Operations of Al-Noor Charity Organization"
+                alt="Mr. Feroze Farook, Vice Chairman of the Board of Al-Noor Charity Organization"
                 loading="lazy"
                 decoding="async"
               />
               <div className="card-text">
                 <h3>Mr. Feroze Farook</h3>
                 <p>
-                  <strong>Director of Operations</strong>
+                  <strong>Vice Chairman of the Board</strong>
                 </p>
                 <a href="tel:+94777377754" className="team-phone">
                   <i className="fas fa-phone" aria-hidden="true" />
@@ -96,6 +96,17 @@ export default function AboutPage() {
                 <p>{item.description}</p>
               </article>
             ))}
+          </div>
+          <div className="values-block">
+            <h2>{aboutContent.valuesHeading}</h2>
+            <ul className="values-grid">
+              {aboutContent.values.map((value) => (
+                <li className="value-item" key={value.title}>
+                  <i className={value.icon} aria-hidden="true" />
+                  <span>{value.title}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

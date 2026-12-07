@@ -1427,11 +1427,11 @@
   ],
   "about": {
     "title": "Our Journey",
-    "subtitle": "Serving families across Sri Lanka, one village at a time.",
+    "subtitle": "Helping Sri Lanka grow, one family and one village at a time.",
     "storyHeading": "Our Story",
     "storyParagraphs": [
-      "Founded in 2016, Al-Noor Charity Organization works with the poorest communities in Sri Lanka, in villages and towns from Eravur and Ninthavur in the east to Kalpitiya in the west and Deltota in the hills. Our team visits villages, distributes Ramadan food packs and opens tube wells.",
-      "Since then the work has grown into eight programmes: water projects, housing, an orphanage, livestock, medical aid, education, mosques and social support. Much of it is funded by generous donors and partner charities in Kuwait, including Al Najat Charity, while Al-Noor plans, implements and supervises every project on the ground.",
+      "Founded in 2016, Al-Noor Charity Organization exists to help Sri Lanka grow. We believe that when a family has clean water, a safe home, enough food and a chance to learn, a whole community can stand on its own feet. Our team works across the island, visiting villages, distributing Ramadan food packs and opening tube wells where they are needed most.",
+      "Since then the work has grown into eight programmes: water projects, housing, an orphanage, livestock, medical aid, education, mosques and social support. Much of it is made possible by generous donors and partner charities in Kuwait, including Al Najat Charity and Sheikh Abdullah Al-Nouri Charity, while Al-Noor plans, implements and supervises every project on the ground.",
       "Each project is photographed and filmed from the first visit to the opening day, and donors receive reports, often including a follow-up a year later, so they can see exactly what their gift achieved."
     ],
     "storyImage": {
@@ -1441,22 +1441,49 @@
     "founder": {
       "image": {
         "src": "pics/rifky.png",
-        "alt": "Dr. Rifky Ramzan, founder of Al-Noor Charity Organization"
+        "alt": "Dr. Rifky Ramzan, Founder and Chairman of the Board of Al-Noor Charity Organization"
       },
       "eyebrow": "Our Founder",
       "name": "Dr. Rifky Ramzan",
-      "description": "Founder of Al-Noor Charity Organization"
+      "description": "Founder and Chairman of the Board of Al-Noor Charity Organization"
     },
     "mission": [
       {
         "icon": "fas fa-bullseye",
         "title": "Our Mission",
-        "description": "To implement high-impact social and development projects that provide immediate relief and long-term sustainability to impoverished communities across Sri Lanka."
+        "description": "A Sri Lankan charity that helps build and develop communities in need through water, housing, education, health and livelihood projects, working closely with donors and partner charities and making the best use of every gift entrusted to us."
       },
       {
         "icon": "fas fa-eye",
         "title": "Our Vision",
-        "description": "To see a Sri Lanka where every individual has access to clean water, safe shelter, and the opportunity to thrive through quality education and healthcare."
+        "description": "A growing Sri Lanka where every family has clean water, safe shelter and the chance to thrive through quality education and healthcare, built on trusted partnerships and excellence in charitable work."
+      }
+    ],
+    "valuesHeading": "Our Values",
+    "values": [
+      {
+        "icon": "fas fa-users",
+        "title": "Team spirit"
+      },
+      {
+        "icon": "fas fa-award",
+        "title": "Quality in every project"
+      },
+      {
+        "icon": "fas fa-handshake",
+        "title": "Trusted partnerships"
+      },
+      {
+        "icon": "fas fa-seedling",
+        "title": "Growth and development"
+      },
+      {
+        "icon": "fas fa-hand-holding-heart",
+        "title": "Compassion and care"
+      },
+      {
+        "icon": "fas fa-eye",
+        "title": "Transparency and trust"
       }
     ]
   }

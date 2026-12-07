@@ -2052,3 +2052,44 @@ footer {
 .is-auto-looping > * {
     will-change: translate;
 }
+
+/* About page: Our Values */
+.values-block {
+    margin-top: 60px;
+    text-align: center;
+}
+.values-block h2 {
+    color: var(--dark-blue);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.values-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.value-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 28px 20px;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    color: var(--dark-blue);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+.value-item i {
+    font-size: 1.8rem;
+    color: var(--primary-blue);
+}
+@media (max-width: 768px) {
+    .values-block { margin-top: 40px; }
+    .values-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .value-item { padding: 20px 12px; font-size: 0.95rem; }
+}
