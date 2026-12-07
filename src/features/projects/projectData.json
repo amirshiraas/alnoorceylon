@@ -1435,8 +1435,8 @@
       "Each project is photographed and filmed from the first visit to the opening day, and donors receive reports, often including a follow-up a year later, so they can see exactly what their gift achieved."
     ],
     "storyImage": {
-      "src": "pics/about-story.jpg",
-      "alt": "Children receiving gift packs from Al-Noor"
+      "src": "pics/al-noor-logo.png",
+      "alt": "Al-Noor Charity Organization logo"
     },
     "founder": {
       "image": {
@@ -1480,10 +1480,6 @@
       {
         "icon": "fas fa-hand-holding-heart",
         "title": "Compassion and care"
-      },
-      {
-        "icon": "fas fa-eye",
-        "title": "Transparency and trust"
       }
     ],
     "chairmanMessage": {
