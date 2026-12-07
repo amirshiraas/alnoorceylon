@@ -2014,12 +2014,28 @@ footer {
     .category-impact { margin: 0 5%; }
 }
 
-.contact-info { list-style: none; padding: 0; margin: 0 auto 24px; max-width: 520px; }
-.contact-info li { display: flex; align-items: center; gap: 10px; padding: 8px 0; color: #2d3748; border-bottom: 1px solid #edf2f7; }
-.contact-info i { color: #3498db; width: 18px; text-align: center; }
+/* Contact details: icon | label | value columns, so everything lines up
+   and the list is as wide as the form below it. */
+.contact-info { list-style: none; padding: 0; margin: 0 0 24px; }
+.contact-info li {
+    display: grid;
+    grid-template-columns: 22px 84px minmax(0, 1fr);
+    column-gap: 12px;
+    align-items: center;
+    padding: 10px 4px;
+    color: #2d3748;
+    border-bottom: 1px solid #edf2f7;
+}
+.contact-info li > i { color: #3498db; text-align: center; font-size: 1.05rem; }
+.contact-info li > span:not(.contact-inline-links) { color: #4a5568; font-weight: 500; }
+/* Rows with no label (address, email, social links) span both columns. */
+.contact-info li > :nth-child(2):last-child { grid-column: 2 / -1; }
 .contact-info a { color: #1a5276; text-decoration: none; font-weight: 600; }
-.contact-inline-row { flex-wrap: wrap; }
-.contact-inline-links { display: flex; flex: 1; flex-wrap: wrap; gap: 4px 12px; min-width: 0; }
+.contact-info .contact-social-links i { color: #3498db; }
+.contact-inline-links { display: flex; flex-wrap: wrap; gap: 4px 16px; min-width: 0; }
+@media (max-width: 400px) {
+    .contact-info li { grid-template-columns: 20px 84px minmax(0, 1fr); column-gap: 8px; font-size: 0.92rem; }
+}
 .contact-social-links a { display: inline-flex; align-items: center; gap: 5px; }
 .footer-contact { font-size: 0.9rem; opacity: 0.9; margin-bottom: 8px; }
 .footer-contact a { color: inherit; text-decoration: none; }
