@@ -2068,12 +2068,23 @@ footer {
     margin-bottom: 30px;
 }
 .values-grid {
+    --values-gap: 20px;
+    --values-per-row: 5;
     list-style: none;
     margin: 0;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--values-gap);
+}
+.values-grid .value-item {
+    flex: 0 0 calc((100% - (var(--values-per-row) - 1) * var(--values-gap)) / var(--values-per-row));
+    box-sizing: border-box;
+}
+/* Phones and tablets: three per row, last row centred. */
+@media (max-width: 1024px) {
+    .values-grid { --values-per-row: 3; }
 }
 .value-item {
     display: flex;
@@ -2094,8 +2105,9 @@ footer {
 }
 @media (max-width: 768px) {
     .values-block { margin-top: 40px; }
-    .values-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .value-item { padding: 20px 12px; font-size: 0.95rem; }
+    .values-grid { --values-gap: 10px; }
+    .value-item { padding: 16px 6px; font-size: 0.82rem; gap: 8px; line-height: 1.3; }
+    .value-item i { font-size: 1.5rem; }
 }
 
 /* About page: Chairman's message */
@@ -2164,4 +2176,10 @@ footer {
 
 .team-card img.member-team-image {
     object-position: center 25%;
+}
+.values-grid .value-item { min-width: 0; }
+@media (max-width: 400px) {
+    .values-grid { --values-gap: 8px; }
+    .value-item { padding: 14px 4px; font-size: 0.74rem; }
+    .value-item i { font-size: 1.3rem; }
 }
