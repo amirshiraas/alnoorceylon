@@ -2052,3 +2052,96 @@ footer {
 .is-auto-looping > * {
     will-change: translate;
 }
+
+/* About page: Our Values */
+.values-block {
+    margin-top: 60px;
+    text-align: center;
+}
+.values-block h2 {
+    color: var(--dark-blue);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.values-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.value-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 28px 20px;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    color: var(--dark-blue);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+.value-item i {
+    font-size: 1.8rem;
+    color: var(--primary-blue);
+}
+@media (max-width: 768px) {
+    .values-block { margin-top: 40px; }
+    .values-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .value-item { padding: 20px 12px; font-size: 0.95rem; }
+}
+
+/* About page: Chairman's message */
+.chairman-section {
+    padding: 70px 10%;
+}
+.chairman-message {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 50px;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--primary-blue);
+}
+.chairman-message > i {
+    font-size: 2.2rem;
+    color: var(--primary-blue);
+    opacity: 0.5;
+}
+.chairman-message h2 {
+    color: var(--dark-blue);
+    font-size: 2rem;
+    margin: 10px 0 20px;
+}
+.chairman-message blockquote {
+    margin: 0;
+}
+.chairman-message blockquote p {
+    color: #555;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0 0 16px;
+}
+.chairman-message figcaption {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.chairman-message figcaption strong {
+    color: var(--dark-blue);
+    font-size: 1.1rem;
+}
+.chairman-message figcaption span {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+@media (max-width: 768px) {
+    .chairman-section { padding: 40px 5%; }
+    .chairman-message { padding: 28px 22px; }
+    .chairman-message h2 { font-size: 1.6rem; }
+}

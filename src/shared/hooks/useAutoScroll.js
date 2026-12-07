@@ -1,20 +1,22 @@
 import { useEffect, useRef, useState } from "react";
 
-const SPEED = 0.6; // pixels per frame
+const SPEED = 40; // pixels per second
 const RESUME_DELAY = 2500; // ms after a swipe before auto-scroll resumes
 
 // Auto-scrolls a horizontal row forever without jumping back to the start.
 // Returns [ref, loop]: when `loop` is true the row overflows and the component
 // should render its items twice (second copy aria-hidden).
 //
-// The row is moved with the CSS `translate` property on each item rather than
-// by changing scrollLeft: a large scrollLeft jump makes iOS Safari repaint and
-// flash blank, while a translate is composited on the GPU. Wrapping by exactly
+// The row is moved with a Web Animation of the CSS `translate` property on
+// each item rather than by changing scrollLeft: a large scrollLeft jump makes
+// iOS Safari repaint and flash blank, while a translate animation runs on the
+// GPU compositor. Wrapping by exactly
 // one copy's width is invisible because both copies look the same. `translate`
 // is separate from `transform`, so hover effects on the cards keep working.
 export default function useAutoScroll() {
   const ref = useRef(null);
   const [loop, setLoop] = useState(false);
+  const [contentWidth, setContentWidth] = useState(0);
 
   // Decide whether the original items overflow the row.
   useEffect(() => {
@@ -31,6 +33,7 @@ export default function useAutoScroll() {
       if (!first || !last) return;
       const width = last.offsetLeft + last.offsetWidth - first.offsetLeft;
       setLoop(width > el.clientWidth);
+      setContentWidth(Math.round(width));
     };
 
     check();
@@ -48,39 +51,54 @@ export default function useAutoScroll() {
     el.classList.add("is-auto-looping");
     el.scrollLeft = 0;
 
-    let frame;
-    let offset = 0;
+    const items = Array.from(el.children);
+    const width = items[items.length / 2].offsetLeft - items[0].offsetLeft;
+    if (width <= 0) return undefined;
+
+    // One looping animation per item, all driven by the same clock. The
+    // browser runs these on the compositor, so they stay smooth even when the
+    // page is busy, and timing is based on real time, not frame count.
+    const duration = (width / SPEED) * 1000;
+    const animations = items.map((item) =>
+      item.animate(
+        [{ translate: "0 0" }, { translate: `${-width}px 0` }],
+        { duration, iterations: Infinity, easing: "linear" },
+      ),
+    );
+
     let hovered = false;
     let dragging = false;
     let pointerId = null;
     let lastX = 0;
-    let resumeAt = 0;
+    let resumeTimer;
 
-    const period = () => {
-      const half = el.children.length / 2;
-      return el.children[half].offsetLeft - el.children[0].offsetLeft;
+    const offset = () =>
+      ((animations[0].currentTime ?? 0) / duration) * width;
+    const setOffset = (px) => {
+      const wrapped = ((px % width) + width) % width;
+      const time = (wrapped / width) * duration;
+      for (const animation of animations) animation.currentTime = time;
     };
-
-    const apply = () => {
-      const width = period();
-      if (width > 0) offset = ((offset % width) + width) % width;
-      const value = `${-offset}px 0`;
-      for (const child of el.children) child.style.translate = value;
+    const pause = () => {
+      window.clearTimeout(resumeTimer);
+      for (const animation of animations) animation.pause();
     };
-
-    const animate = (now) => {
-      if (!hovered && !dragging && now >= resumeAt) {
-        offset += SPEED;
-        apply();
+    const play = () => {
+      if (hovered || dragging) return;
+      const time = animations[0].currentTime;
+      for (const animation of animations) {
+        animation.play();
+        animation.currentTime = time;
       }
-      frame = window.requestAnimationFrame(animate);
     };
 
     const onEnter = () => {
       hovered = true;
+      pause();
     };
     const onLeave = () => {
       hovered = false;
+      play();
     };
 
     // Finger / pen swipes move the row by hand.
@@ -89,26 +107,25 @@ export default function useAutoScroll() {
       dragging = true;
       pointerId = event.pointerId;
       lastX = event.clientX;
+      pause();
     };
     const onPointerMove = (event) => {
       if (!dragging || event.pointerId !== pointerId) return;
-      offset -= event.clientX - lastX;
+      setOffset(offset() - (event.clientX - lastX));
       lastX = event.clientX;
-      apply();
     };
     const onPointerEnd = (event) => {
       if (event.pointerId !== pointerId) return;
       dragging = false;
       pointerId = null;
-      resumeAt = performance.now() + RESUME_DELAY;
+      resumeTimer = window.setTimeout(play, RESUME_DELAY);
     };
 
     // Trackpad horizontal scrolling on desktop.
     const onWheel = (event) => {
       if (Math.abs(event.deltaX) <= Math.abs(event.deltaY)) return;
       event.preventDefault();
-      offset += event.deltaX;
-      apply();
+      setOffset(offset() + event.deltaX);
     };
 
     el.addEventListener("mouseenter", onEnter);
@@ -118,10 +135,10 @@ export default function useAutoScroll() {
     el.addEventListener("pointerup", onPointerEnd);
     el.addEventListener("pointercancel", onPointerEnd);
     el.addEventListener("wheel", onWheel, { passive: false });
-    frame = window.requestAnimationFrame(animate);
 
     return () => {
-      window.cancelAnimationFrame(frame);
+      window.clearTimeout(resumeTimer);
+      for (const animation of animations) animation.cancel();
       el.removeEventListener("mouseenter", onEnter);
       el.removeEventListener("mouseleave", onLeave);
       el.removeEventListener("pointerdown", onPointerDown);
@@ -130,9 +147,8 @@ export default function useAutoScroll() {
       el.removeEventListener("pointercancel", onPointerEnd);
       el.removeEventListener("wheel", onWheel);
       el.classList.remove("is-auto-looping");
-      for (const child of el.children) child.style.translate = "";
     };
-  }, [loop]);
+  }, [loop, contentWidth]);
 
   return [ref, loop];
 }

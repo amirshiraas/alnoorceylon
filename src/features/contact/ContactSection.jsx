@@ -62,8 +62,20 @@ export default function ContactSection({
             <span>Mobile:</span>
             <span className="contact-inline-links">
               <a href="tel:+94777377754">+94 77 737 7754</a>
-              <a href="tel:+94715534755">+94 71 553 4755</a>
               <a href="tel:+94777900003">+94 77 790 0003</a>
+            </span>
+          </li>
+          <li className="contact-inline-row">
+            <i className="fab fa-whatsapp" aria-hidden="true" />
+            <span>WhatsApp:</span>
+            <span className="contact-inline-links">
+              <a
+                href="https://wa.me/94723331442"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                +94 72 333 1442
+              </a>
             </span>
           </li>
         </ul>
