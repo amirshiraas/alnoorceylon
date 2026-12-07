@@ -63,13 +63,13 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/amer.jpg"
-                alt="Mr. Amer, Board Member of Al-Noor Charity Organization"
+                alt="Mr. Amer Shiraas, Board Member of Al-Noor Charity Organization"
                 className="member-team-image"
                 loading="lazy"
                 decoding="async"
               />
               <div className="card-text">
-                <h3>Mr. Amer</h3>
+                <h3>Mr. Amer Shiraas</h3>
                 <p>
                   <strong>Board Member</strong>
                 </p>
