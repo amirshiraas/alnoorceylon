@@ -9,10 +9,6 @@ export default function SiteFooter() {
         &nbsp;|&nbsp; <a href="tel:+94112815922">+94 11 281 5922</a>
       </div>
       <div className="footer-contact">
-        Mobile: <a href="tel:+94777377754">+94 77 737 7754</a> &nbsp;|&nbsp;{" "}
-        <a href="tel:+94777900003">+94 77 790 0003</a>
-      </div>
-      <div className="footer-contact">
         WhatsApp:{" "}
         <a
           href="https://wa.me/94723331442"
@@ -21,6 +17,10 @@ export default function SiteFooter() {
         >
           +94 72 333 1442
         </a>
+      </div>
+      <div className="footer-contact">
+        Mobile: <a href="tel:+94777377754">+94 77 737 7754</a> &nbsp;|&nbsp;{" "}
+        <a href="tel:+94777900003">+94 77 790 0003</a>
       </div>
       <div className="footer-social-links">
         {socialLinks.map((link) => (
