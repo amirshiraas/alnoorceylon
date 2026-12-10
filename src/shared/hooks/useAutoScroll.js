@@ -4,66 +4,75 @@ const SPEED = 40; // pixels per second
 const RESUME_DELAY = 2500; // ms after a swipe before auto-scroll resumes
 
 // Auto-scrolls a horizontal row forever without jumping back to the start.
-// Returns [ref, loop]: when `loop` is true the row overflows and the component
-// should render its items twice (second copy aria-hidden).
 //
-// The row is moved with a Web Animation of the CSS `translate` property on
-// each item rather than by changing scrollLeft: a large scrollLeft jump makes
-// iOS Safari repaint and flash blank, while a translate animation runs on the
-// GPU compositor. Wrapping by exactly
-// one copy's width is invisible because both copies look the same. `translate`
-// is separate from `transform`, so hover effects on the cards keep working.
+// Returns [viewportRef, trackRef, loop]. The component renders
+//   <viewport ref={viewportRef}><track ref={trackRef}>items</track></viewport>
+// and, when `loop` is true, renders its items twice (second copy aria-hidden).
+//
+// Only the track moves, with ONE Web Animation of `transform`. The browser
+// runs it on the compositor, so it stays smooth while the page is busy, and
+// because there is a single moving layer nothing can drift out of step. (An
+// earlier version animated every card separately; iOS Safari let those drift
+// apart and sometimes stopped drawing them.) Wrapping by exactly one copy's
+// width is invisible because both copies look the same.
 export default function useAutoScroll() {
-  const ref = useRef(null);
+  const viewportRef = useRef(null);
+  const trackRef = useRef(null);
   const [loop, setLoop] = useState(false);
-  const [contentWidth, setContentWidth] = useState(0);
+  const [period, setPeriod] = useState(0);
 
-  // Decide whether the original items overflow the row.
+  // Decide whether the original items overflow the row, and measure one copy.
   useEffect(() => {
-    const el = ref.current;
-    if (!el) return undefined;
+    const viewport = viewportRef.current;
+    const track = trackRef.current;
+    if (!viewport || !track) return undefined;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return undefined; // leave the row as a normal swipeable list
     }
 
-    const check = () => {
-      const count = loop ? el.children.length / 2 : el.children.length;
-      const first = el.children[0];
-      const last = el.children[count - 1];
+    const measure = () => {
+      const items = track.children;
+      const count = loop ? items.length / 2 : items.length;
+      const first = items[0];
+      const last = items[count - 1];
       if (!first || !last) return;
-      const width = last.offsetLeft + last.offsetWidth - first.offsetLeft;
-      setLoop(width > el.clientWidth);
-      setContentWidth(Math.round(width));
+      const style = getComputedStyle(viewport);
+      const available =
+        viewport.clientWidth -
+        parseFloat(style.paddingLeft) -
+        parseFloat(style.paddingRight);
+      const contentWidth = last.offsetLeft + last.offsetWidth - first.offsetLeft;
+      setLoop(contentWidth > available + 1);
+      if (loop) {
+        // Distance from the first item to its copy: exactly one loop.
+        setPeriod(items[count].offsetLeft - first.offsetLeft);
+      }
     };
 
-    check();
+    measure();
     if (!("ResizeObserver" in window)) return undefined;
-    const observer = new ResizeObserver(check);
-    observer.observe(el);
+    const observer = new ResizeObserver(measure);
+    observer.observe(viewport);
+    observer.observe(track);
     return () => observer.disconnect();
   }, [loop]);
 
   // Animate while looping.
   useEffect(() => {
-    const el = ref.current;
-    if (!el || !loop) return undefined;
+    const viewport = viewportRef.current;
+    const track = trackRef.current;
+    if (!viewport || !track || !loop || period <= 0) return undefined;
 
-    el.classList.add("is-auto-looping");
-    el.scrollLeft = 0;
+    viewport.classList.add("is-auto-looping");
+    viewport.scrollLeft = 0;
 
-    const items = Array.from(el.children);
-    const width = items[items.length / 2].offsetLeft - items[0].offsetLeft;
-    if (width <= 0) return undefined;
-
-    // One looping animation per item, all driven by the same clock. The
-    // browser runs these on the compositor, so they stay smooth even when the
-    // page is busy, and timing is based on real time, not frame count.
-    const duration = (width / SPEED) * 1000;
-    const animations = items.map((item) =>
-      item.animate(
-        [{ translate: "0 0" }, { translate: `${-width}px 0` }],
-        { duration, iterations: Infinity, easing: "linear" },
-      ),
+    const duration = (period / SPEED) * 1000;
+    const animation = track.animate(
+      [
+        { transform: "translate3d(0, 0, 0)" },
+        { transform: `translate3d(${-period}px, 0, 0)` },
+      ],
+      { duration, iterations: Infinity, easing: "linear" },
     );
 
     let hovered = false;
@@ -72,24 +81,18 @@ export default function useAutoScroll() {
     let lastX = 0;
     let resumeTimer;
 
-    const offset = () =>
-      ((animations[0].currentTime ?? 0) / duration) * width;
+    const offset = () => ((animation.currentTime ?? 0) / duration) * period;
     const setOffset = (px) => {
-      const wrapped = ((px % width) + width) % width;
-      const time = (wrapped / width) * duration;
-      for (const animation of animations) animation.currentTime = time;
+      const wrapped = ((px % period) + period) % period;
+      animation.currentTime = (wrapped / period) * duration;
     };
     const pause = () => {
       window.clearTimeout(resumeTimer);
-      for (const animation of animations) animation.pause();
+      animation.pause();
     };
     const play = () => {
       if (hovered || dragging) return;
-      const time = animations[0].currentTime;
-      for (const animation of animations) {
-        animation.play();
-        animation.currentTime = time;
-      }
+      animation.play();
     };
 
     const onEnter = () => {
@@ -128,27 +131,27 @@ export default function useAutoScroll() {
       setOffset(offset() + event.deltaX);
     };
 
-    el.addEventListener("mouseenter", onEnter);
-    el.addEventListener("mouseleave", onLeave);
-    el.addEventListener("pointerdown", onPointerDown);
-    el.addEventListener("pointermove", onPointerMove);
-    el.addEventListener("pointerup", onPointerEnd);
-    el.addEventListener("pointercancel", onPointerEnd);
-    el.addEventListener("wheel", onWheel, { passive: false });
+    viewport.addEventListener("mouseenter", onEnter);
+    viewport.addEventListener("mouseleave", onLeave);
+    viewport.addEventListener("pointerdown", onPointerDown);
+    viewport.addEventListener("pointermove", onPointerMove);
+    viewport.addEventListener("pointerup", onPointerEnd);
+    viewport.addEventListener("pointercancel", onPointerEnd);
+    viewport.addEventListener("wheel", onWheel, { passive: false });
 
     return () => {
       window.clearTimeout(resumeTimer);
-      for (const animation of animations) animation.cancel();
-      el.removeEventListener("mouseenter", onEnter);
-      el.removeEventListener("mouseleave", onLeave);
-      el.removeEventListener("pointerdown", onPointerDown);
-      el.removeEventListener("pointermove", onPointerMove);
-      el.removeEventListener("pointerup", onPointerEnd);
-      el.removeEventListener("pointercancel", onPointerEnd);
-      el.removeEventListener("wheel", onWheel);
-      el.classList.remove("is-auto-looping");
+      animation.cancel();
+      viewport.removeEventListener("mouseenter", onEnter);
+      viewport.removeEventListener("mouseleave", onLeave);
+      viewport.removeEventListener("pointerdown", onPointerDown);
+      viewport.removeEventListener("pointermove", onPointerMove);
+      viewport.removeEventListener("pointerup", onPointerEnd);
+      viewport.removeEventListener("pointercancel", onPointerEnd);
+      viewport.removeEventListener("wheel", onWheel);
+      viewport.classList.remove("is-auto-looping");
     };
-  }, [loop, contentWidth]);
+  }, [loop, period]);
 
-  return [ref, loop];
+  return [viewportRef, trackRef, loop];
 }

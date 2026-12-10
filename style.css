@@ -2065,12 +2065,22 @@ footer {
 
 /* Auto-looping rows (see useAutoScroll): items are moved with `translate`,
    so native scrolling is switched off and vertical page swipes still work. */
+.auto-scroll-track {
+    display: flex;
+    gap: inherit;
+    flex: 0 0 auto;
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
 .is-auto-looping {
     overflow-x: hidden;
     touch-action: pan-y;
 }
-.is-auto-looping > * {
-    will-change: translate;
+.is-auto-looping > .auto-scroll-track {
+    will-change: transform;
+    backface-visibility: hidden;
 }
 
 /* About page: Our Values */
