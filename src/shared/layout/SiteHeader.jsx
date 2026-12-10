@@ -27,7 +27,7 @@ export default function SiteHeader({ activePage, contactHref }) {
         <a
           href="/home"
           className="logo"
-          aria-label="Al-Noor Charity Organization home"
+          aria-label="Al-Noor Charity Association home"
         >
           <img
             src="/pics/al-noor-logo.png"
@@ -35,7 +35,7 @@ export default function SiteHeader({ activePage, contactHref }) {
             className="nav-logo-img"
           />
           <div>
-            AL-NOOR <span>CHARITY ORGANIZATION</span>
+            AL-NOOR <span>CHARITY ASSOCIATION</span>
           </div>
         </a>
 

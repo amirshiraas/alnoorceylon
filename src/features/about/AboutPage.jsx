@@ -45,7 +45,7 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/feeros.png"
-                alt="Mr. Feroze Farook, Vice Chairman of the Board of Al-Noor Charity Organization"
+                alt="Mr. Feroze Farook, Vice Chairman of the Board of Al-Noor Charity Association"
                 loading="lazy"
                 decoding="async"
               />
@@ -63,7 +63,7 @@ export default function AboutPage() {
             <article className="team-card">
               <img
                 src="/pics/amer.jpg"
-                alt="Mr. Amer Shiraas, Board Member of Al-Noor Charity Organization"
+                alt="Mr. Amer Shiraas, Board Member of Al-Noor Charity Association"
                 className="member-team-image"
                 loading="lazy"
                 decoding="async"

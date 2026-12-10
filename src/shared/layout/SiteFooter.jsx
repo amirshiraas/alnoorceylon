@@ -35,7 +35,7 @@ export default function SiteFooter() {
         ))}
       </div>
       <p>
-        &copy; {new Date().getFullYear()} Al-Noor Charity Organization - Sri
+        &copy; {new Date().getFullYear()} Al-Noor Charity Association - Sri
         Lanka. All Rights Reserved.
       </p>
     </footer>
