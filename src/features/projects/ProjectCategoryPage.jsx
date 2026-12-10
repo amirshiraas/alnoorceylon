@@ -28,7 +28,7 @@ function CompletedProjectCard({ project, duplicate = false }) {
 }
 
 export default function ProjectCategoryPage({ category, onOpenDonation }) {
-  const [sliderRef, loop] = useAutoScroll();
+  const [sliderRef, trackRef, loop] = useAutoScroll();
   const copies = loop ? [false, true] : [false];
   const metrics = impactReport.groups
     .flatMap((group) => group.items)
@@ -107,15 +107,17 @@ export default function ProjectCategoryPage({ category, onOpenDonation }) {
           Real projects from our field archive. Hover to pause.
         </p>
         <div className="completed-slider-wrapper" ref={sliderRef}>
-          {copies.map((duplicate) =>
-            category.completedProjects.map((project, index) => (
-              <CompletedProjectCard
-                project={project}
-                duplicate={duplicate}
-                key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
-              />
-            )),
-          )}
+          <div className="auto-scroll-track" ref={trackRef}>
+            {copies.map((duplicate) =>
+              category.completedProjects.map((project, index) => (
+                <CompletedProjectCard
+                  project={project}
+                  duplicate={duplicate}
+                  key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
+                />
+              )),
+            )}
+          </div>
         </div>
       </section>
 

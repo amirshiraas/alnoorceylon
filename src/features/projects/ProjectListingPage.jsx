@@ -28,7 +28,7 @@ function ProjectItem({ project, duplicate = false }) {
 }
 
 function CategoryImpact({ categoryKey, categoryTitle }) {
-  const [listRef, loop] = useAutoScroll();
+  const [listRef, listTrackRef, loop] = useAutoScroll();
   const copies = loop ? [false, true] : [false];
   const metrics = impactReport.groups
     .flatMap((group) => group.items)
@@ -44,27 +44,29 @@ function CategoryImpact({ categoryKey, categoryTitle }) {
       aria-label={`Reported results for ${categoryTitle}`}
     >
       <h3>Reported Results</h3>
-      <ul className="category-impact-list" ref={listRef}>
-        {copies.map((duplicate) =>
-          metrics.map((item) => (
-            <li
-              key={`${duplicate ? "copy" : "main"}-${item.label}`}
-              aria-hidden={duplicate || undefined}
-            >
-              <strong>
-                {duplicate ? item.count : <CountUp value={item.count} />}
-              </strong>
-              <span>{item.label}</span>
-            </li>
-          )),
-        )}
-      </ul>
+      <div className="category-impact-list" ref={listRef}>
+        <ul className="auto-scroll-track" ref={listTrackRef}>
+          {copies.map((duplicate) =>
+            metrics.map((item) => (
+              <li
+                key={`${duplicate ? "copy" : "main"}-${item.label}`}
+                aria-hidden={duplicate || undefined}
+              >
+                <strong>
+                  {duplicate ? item.count : <CountUp value={item.count} />}
+                </strong>
+                <span>{item.label}</span>
+              </li>
+            )),
+          )}
+        </ul>
+      </div>
     </aside>
   );
 }
 
 function CategoryRow({ category }) {
-  const [sliderRef, loop] = useAutoScroll();
+  const [sliderRef, trackRef, loop] = useAutoScroll();
   const copies = loop ? [false, true] : [false];
 
   return (
@@ -76,15 +78,17 @@ function CategoryRow({ category }) {
         </a>
       </div>
       <div className="slider-wrapper" ref={sliderRef}>
-        {copies.map((duplicate) =>
-          category.projects.map((project, index) => (
-            <ProjectItem
-              project={project}
-              duplicate={duplicate}
-              key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
-            />
-          )),
-        )}
+        <div className="auto-scroll-track" ref={trackRef}>
+          {copies.map((duplicate) =>
+            category.projects.map((project, index) => (
+              <ProjectItem
+                project={project}
+                duplicate={duplicate}
+                key={`${duplicate ? "copy" : "main"}-${project.title}-${index}`}
+              />
+            )),
+          )}
+        </div>
       </div>
       <CategoryImpact
         categoryKey={category.key}
