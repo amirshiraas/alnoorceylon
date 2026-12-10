@@ -883,12 +883,12 @@ footer {
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
     overflow: hidden;
     border: 1px solid #f2f2f2;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: translate 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
 }
 
 .project-item:hover {
-    transform: translateY(-8px);
+    translate: 0 -8px;
     box-shadow: 0 12px 30px rgba(0,0,0,0.1);
 }
 
@@ -1122,11 +1122,11 @@ footer {
     border: 1px solid #edf2f7;
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: translate 0.3s ease, box-shadow 0.3s ease;
 }
 
 .completed-card:hover {
-    transform: translateY(-8px);
+    translate: 0 -8px;
     box-shadow: 0 12px 30px rgba(0,0,0,0.1);
 }
 
@@ -2000,7 +2000,8 @@ footer {
     color: var(--dark-blue);
     font-size: 1.5rem;
 }
-.category-impact-list span {
+/* Only the label under each number (CountUp puts spans inside <strong>). */
+.category-impact-list li > span {
     color: #4a5568;
     font-size: 0.9rem;
 }
@@ -2078,9 +2079,9 @@ footer {
     overflow-x: hidden;
     touch-action: pan-y;
 }
-.is-auto-looping > .auto-scroll-track {
+/* Each card is its own small layer (see useAutoScroll). */
+.is-auto-looping > .auto-scroll-track > * {
     will-change: transform;
-    backface-visibility: hidden;
 }
 
 /* About page: Our Values */

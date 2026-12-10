@@ -9,12 +9,16 @@ const RESUME_DELAY = 2500; // ms after a swipe before auto-scroll resumes
 //   <viewport ref={viewportRef}><track ref={trackRef}>items</track></viewport>
 // and, when `loop` is true, renders its items twice (second copy aria-hidden).
 //
-// Only the track moves, with ONE Web Animation of `transform`. The browser
-// runs it on the compositor, so it stays smooth while the page is busy, and
-// because there is a single moving layer nothing can drift out of step. (An
-// earlier version animated every card separately; iOS Safari let those drift
-// apart and sometimes stopped drawing them.) Wrapping by exactly one copy's
-// width is invisible because both copies look the same.
+// How it moves: one requestAnimationFrame loop sets the same transform on
+// every card in the same frame, using real elapsed time for a steady speed on
+// 60 Hz and 120 Hz screens. Each card is its own small GPU layer.
+// Earlier attempts and why they were replaced (all on iOS Safari):
+//   - changing scrollLeft: a full-loop jump flashed the row blank;
+//   - one Web Animation per card: the animations drifted apart (overlaps);
+//   - one Web Animation on the whole track: the track is several thousand
+//     pixels wide, and Safari left parts of such a wide layer unpainted.
+// Wrapping by exactly one copy's width is invisible because both copies
+// look the same.
 export default function useAutoScroll() {
   const viewportRef = useRef(null);
   const trackRef = useRef(null);
@@ -66,42 +70,37 @@ export default function useAutoScroll() {
     viewport.classList.add("is-auto-looping");
     viewport.scrollLeft = 0;
 
-    const duration = (period / SPEED) * 1000;
-    const animation = track.animate(
-      [
-        { transform: "translate3d(0, 0, 0)" },
-        { transform: `translate3d(${-period}px, 0, 0)` },
-      ],
-      { duration, iterations: Infinity, easing: "linear" },
-    );
-
+    const items = Array.from(track.children);
+    let offset = 0;
+    let last = null;
+    let frame;
     let hovered = false;
     let dragging = false;
     let pointerId = null;
     let lastX = 0;
-    let resumeTimer;
+    let resumeAt = 0;
 
-    const offset = () => ((animation.currentTime ?? 0) / duration) * period;
-    const setOffset = (px) => {
-      const wrapped = ((px % period) + period) % period;
-      animation.currentTime = (wrapped / period) * duration;
+    const apply = () => {
+      offset = ((offset % period) + period) % period;
+      const value = `translate3d(${-offset}px, 0, 0)`;
+      for (const item of items) item.style.transform = value;
     };
-    const pause = () => {
-      window.clearTimeout(resumeTimer);
-      animation.pause();
-    };
-    const play = () => {
-      if (hovered || dragging) return;
-      animation.play();
+
+    const tick = (now) => {
+      if (last !== null && !hovered && !dragging && now >= resumeAt) {
+        // Cap the step so a background tab or a long frame never jumps far.
+        offset += (SPEED * Math.min(now - last, 100)) / 1000;
+        apply();
+      }
+      last = now;
+      frame = window.requestAnimationFrame(tick);
     };
 
     const onEnter = () => {
       hovered = true;
-      pause();
     };
     const onLeave = () => {
       hovered = false;
-      play();
     };
 
     // Finger / pen swipes move the row by hand.
@@ -110,25 +109,26 @@ export default function useAutoScroll() {
       dragging = true;
       pointerId = event.pointerId;
       lastX = event.clientX;
-      pause();
     };
     const onPointerMove = (event) => {
       if (!dragging || event.pointerId !== pointerId) return;
-      setOffset(offset() - (event.clientX - lastX));
+      offset -= event.clientX - lastX;
       lastX = event.clientX;
+      apply();
     };
     const onPointerEnd = (event) => {
       if (event.pointerId !== pointerId) return;
       dragging = false;
       pointerId = null;
-      resumeTimer = window.setTimeout(play, RESUME_DELAY);
+      resumeAt = performance.now() + RESUME_DELAY;
     };
 
     // Trackpad horizontal scrolling on desktop.
     const onWheel = (event) => {
       if (Math.abs(event.deltaX) <= Math.abs(event.deltaY)) return;
       event.preventDefault();
-      setOffset(offset() + event.deltaX);
+      offset += event.deltaX;
+      apply();
     };
 
     viewport.addEventListener("mouseenter", onEnter);
@@ -138,10 +138,11 @@ export default function useAutoScroll() {
     viewport.addEventListener("pointerup", onPointerEnd);
     viewport.addEventListener("pointercancel", onPointerEnd);
     viewport.addEventListener("wheel", onWheel, { passive: false });
+    frame = window.requestAnimationFrame(tick);
 
     return () => {
-      window.clearTimeout(resumeTimer);
-      animation.cancel();
+      window.cancelAnimationFrame(frame);
+      for (const item of items) item.style.transform = "";
       viewport.removeEventListener("mouseenter", onEnter);
       viewport.removeEventListener("mouseleave", onLeave);
       viewport.removeEventListener("pointerdown", onPointerDown);
