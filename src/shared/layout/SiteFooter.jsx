@@ -1,4 +1,5 @@
 import { socialLinks } from "../socialLinks.js";
+import AAACredit from "./AAACredit.jsx";
 
 export default function SiteFooter() {
   return (
@@ -38,6 +39,7 @@ export default function SiteFooter() {
         &copy; {new Date().getFullYear()} Al-Noor Charity Association - Sri
         Lanka. All Rights Reserved.
       </p>
+      <AAACredit />
     </footer>
   );
 }
