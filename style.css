@@ -2210,3 +2210,52 @@ footer {
     .value-item { padding: 14px 4px; font-size: 0.74rem; }
     .value-item i { font-size: 1.3rem; }
 }
+
+/* ============================================
+   AAA DIGITAL LABS CREDIT (bottom of footer)
+   ============================================
+   New, self-contained rules. They do not change any existing footer style.
+   ============================================ */
+.aaa-credit {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 16px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 13px;
+    line-height: 1.4;
+}
+.aaa-credit a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+}
+.aaa-credit a:hover,
+.aaa-credit a:focus-visible {
+    opacity: 1;
+}
+.aaa-credit__name {
+    font-weight: 600;
+}
+.aaa-credit__logo {
+    display: block;
+    height: 14px;
+    width: auto;
+}
+.aaa-credit__social {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+.aaa-credit__icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+}
