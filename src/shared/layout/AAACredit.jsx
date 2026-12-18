@@ -67,10 +67,13 @@ function FacebookIcon() {
 export default function AAACredit() {
   return (
     <div className="aaa-credit">
-      <a href={AAA_INSTAGRAM_URL} className="aaa-credit__brand" {...linkProps}>
-        <AAALogo />
-        <span className="aaa-credit__name">AAA Digital Labs</span>
-      </a>
+      <span className="aaa-credit__byline">
+        <span className="aaa-credit__label">Designed &amp; developed by</span>
+        <a href={AAA_INSTAGRAM_URL} className="aaa-credit__brand" {...linkProps}>
+          <AAALogo />
+          <span className="aaa-credit__name">AAA Digital Labs</span>
+        </a>
+      </span>
       <span className="aaa-credit__social">
         <a
           href={AAA_INSTAGRAM_URL}

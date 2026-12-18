@@ -2259,3 +2259,15 @@ footer {
     width: 16px;
     height: 16px;
 }
+/* "Designed & developed by" sits right before the logo link, as plain text. */
+.aaa-credit__byline {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 6px;
+}
+.aaa-credit__label {
+    font-weight: 400;
+    opacity: 0.75;
+}
